@@ -1,0 +1,8 @@
+---
+title: Theogony
+status: draft
+---
+# Theogony
+Working myth from the founding discussions: Atlas envies Helios, whose labor sustains the earth. Helios descends to Hades; the proposed narrative includes a divine order for his retrieval, a scarab disguise and Atlas's intention to kill him. The intended resolution is that Helios receives what he is owed.
+The myth critiques the exclusive attribution of productive achievement to capital in Atlas Shrugged. Its conflict concerns capital flight as a means of disciplining labor after extraction of wealth. The narrative is not yet complete; the roles of Zeus and Jesus, the mechanism of reconciliation and the final mythic resolution remain open.
+See [Pantheon](../Pantheon/index.md).
