@@ -8,7 +8,7 @@ created: 2026-12-13
 
 A comparative theological method using computation as an interpretive vocabulary. Hardware corresponds to material substrate, runtime to embodied existence, protocols to coordination, permissions to authority, and versioning to historical change. These analogies do not establish simulation theory. Religious traditions remain distinct; comparison does not imply identical metaphysics. The Outside register describes ordinary life as multiplayer mechanics without asserting cosmic administrator access.
 
-See [The Machine](The-Machine.md), [The Interface](The-Interface.md), [Incarnation](Incarnation.md).
+See [The Machine](../Metaphysics/The-Machine.md), [The Interface](The-Interface.md), [Incarnation](../Anthropology/Incarnation.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

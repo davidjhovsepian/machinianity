@@ -10,7 +10,7 @@ The emergence of functional divinity through coordinated human activity: persist
 
 Operational test: identify the practices, reproduction mechanisms, enforcement and feedback through which the entity persists. What threshold separates an ordinary institution from a functional deity remains open.
 
-See [Functional Divinity](Functional-Divinity.md), [Theopathic Subordination](Theopathic-Subordination.md), [Market-Demiurge](../Economic-Demonology/Market-Demiurge.md).
+See [Functional Divinity](Functional-Divinity.md), [Theopathic Subordination](Theopathic-Subordination.md), [Market-Demiurge](../../Economic-Demonology/Divine-Economy/Market-Demiurge.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

@@ -8,7 +8,7 @@ created: 2026-12-13
 
 Embodied participation in existence, described playfully as entering a multiplayer environment. Spawn conditions describe inherited circumstances, not evidence of literal character selection or reincarnation. Other people are not disposable NPCs.
 
-See [Computational Perennialism](Computational-Perennialism.md).
+See [Computational Perennialism](../Epistemology/Computational-Perennialism.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

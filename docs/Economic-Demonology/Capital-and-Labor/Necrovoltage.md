@@ -8,7 +8,7 @@ created: 2026-12-13
 
 A satirical term for accumulated economic power capable of commanding present and future labor. Inspired by Marx's distinction between dead and living labor; not a physical energy or a demonstrated quantitative measure. Its relation to non-labor sources of asset value requires clarification.
 
-See [Capitalism as religion](../Political-Theology/Capitalism-as-Religion.md).
+See [Capitalism as religion](../../Political-Theology/Capitalism-as-Religion.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

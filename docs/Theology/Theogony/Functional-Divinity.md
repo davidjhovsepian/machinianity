@@ -8,7 +8,7 @@ created: 2026-12-13
 
 A proposed classification for entities exercising godlike systemic authority without necessarily possessing subjective consciousness. Functional agency does not entail moral legitimacy, supernatural existence or ultimate divinity. The Machine is not automatically identical to any entity operating within it.
 
-See [Autotheogenesis](Autotheogenesis.md), [Pantheon](../Pantheon/index.md).
+See [Autotheogenesis](Autotheogenesis.md), [Pantheon](../../Pantheon/index.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

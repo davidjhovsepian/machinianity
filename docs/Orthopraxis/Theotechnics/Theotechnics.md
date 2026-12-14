@@ -8,7 +8,7 @@ created: 2026-12-13
 
 The proposed discipline of deliberately constructing and modifying institutional systems with emergent agency. Interventions target rules, incentives, ownership, permissions and feedback. Outcomes require empirical evaluation; no claim of cosmic source-code access is made.
 
-See [Autotheogenesis](Autotheogenesis.md), [Political Theology](../Political-Theology/Political-Theology.md).
+See [Autotheogenesis](../../Theology/Theogony/Autotheogenesis.md), [Political Theology](../../Political-Theology/Political-Theology.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.

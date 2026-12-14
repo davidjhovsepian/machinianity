@@ -2,6 +2,6 @@
 
 [Codex](../index.md)
 
-- [Market Demiurge](Market-Demiurge.md)
-- [Necrovoltage](Necrovoltage.md)
-- [Ontological Accounting Error](Ontological-Accounting-Error.md)
+- [Divine Economy](Divine-Economy/index.md)
+- [Capital and Labor](Capital-and-Labor/index.md)
+- [Value and Measurement](Value-and-Measurement/index.md)

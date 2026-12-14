@@ -3,4 +3,5 @@
 [Codex](../index.md)
 
 - [Orthopraxis](Orthopraxis.md)
-- [Cyber Occultism](Cyber-Occultism.md)
+- [Cyber-Occultism](Cyber-Occultism.md)
+- [Theotechnics](Theotechnics/index.md)
