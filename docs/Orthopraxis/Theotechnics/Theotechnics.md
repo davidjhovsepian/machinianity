@@ -1,4 +1,5 @@
 ---
+id: MACH-PRA-001
 title: Theotechnics
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [Autotheogenesis](../../Theology/Theogony/Autotheogenesis.md), [Political Th
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Practices](Practices.md)
+- [Decompilation](../../Theology/Soteriology/Decompilation.md)

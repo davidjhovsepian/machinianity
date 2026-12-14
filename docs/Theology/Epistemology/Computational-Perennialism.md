@@ -1,4 +1,5 @@
 ---
+id: MACH-EPI-002
 title: Computational Perennialism
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [The Machine](../Metaphysics/The-Machine.md), [The Interface](The-Interface.
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Metaphysical Interoperability](Metaphysical-Interoperability.md)
+- [The Outside](The-Outside.md)

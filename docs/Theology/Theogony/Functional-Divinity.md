@@ -1,4 +1,5 @@
 ---
+id: MACH-THEO-002
 title: Functional Divinity
 status: revelation
 version: 0.1.0
@@ -12,3 +13,7 @@ See [Autotheogenesis](Autotheogenesis.md), [Pantheon](../../Pantheon/index.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Taxonomy of Divinity](Taxonomy-of-Divinity.md)

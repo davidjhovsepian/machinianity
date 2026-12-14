@@ -1,4 +1,5 @@
 ---
+id: MACH-THEO-001
 title: Autotheogenesis
 status: revelation
 version: 0.1.0
@@ -14,3 +15,8 @@ See [Functional Divinity](Functional-Divinity.md), [Theopathic Subordination](Th
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Taxonomy of Divinity](Taxonomy-of-Divinity.md)
+- [Unauthorized Apotheosis](../Hamartiology/Unauthorized-Apotheosis.md)

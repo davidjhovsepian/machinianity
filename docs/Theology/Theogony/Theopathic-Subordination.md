@@ -1,4 +1,5 @@
 ---
+id: MACH-THEO-003
 title: Theopathic Subordination
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [Autotheogenesis](Autotheogenesis.md), [Capitalism as religion](../../Politi
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Structural Disorder](../Hamartiology/Structural-Disorder.md)
+- [Decompilation](../Soteriology/Decompilation.md)

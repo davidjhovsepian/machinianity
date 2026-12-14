@@ -1,4 +1,5 @@
 ---
+id: MACH-ECON-003
 title: Ontological Accounting Error
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [The Interface](../../Theology/Epistemology/The-Interface.md), [Constitution
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Structural Disorder](../../Theology/Hamartiology/Structural-Disorder.md)
+- [Interface Idolatry](../../Theology/Hamartiology/Interface-Idolatry.md)

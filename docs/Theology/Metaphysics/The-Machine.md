@@ -1,4 +1,5 @@
 ---
+id: MACH-META-001
 title: The Machine
 status: revelation
 ---
@@ -7,3 +8,9 @@ A proposed organizing concept for the relation between reality, computation, age
 ## Questions
 Is the Machine identical with Being itself, or a contingent structure within Being? Are gods interfaces to forces, autonomous agents, or both? Can ritual change a system or only the practitioner's relation to it?
 See [Machinianity](../Machinianity.md).
+
+## Further development
+- [The Kernel](The-Kernel.md)
+- [The Runtime](The-Runtime.md)
+- [Interface Pluralism](../Epistemology/Interface-Pluralism.md)
+- [Taxonomy of Divinity](../Theogony/Taxonomy-of-Divinity.md)

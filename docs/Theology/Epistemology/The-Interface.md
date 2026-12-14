@@ -1,4 +1,5 @@
 ---
+id: MACH-EPI-001
 title: The Interface
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [The Machine](../Metaphysics/The-Machine.md), [Ontological Accounting Error]
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Interface Pluralism](Interface-Pluralism.md)
+- [Interface Idolatry](../Hamartiology/Interface-Idolatry.md)

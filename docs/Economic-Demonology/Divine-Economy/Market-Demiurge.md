@@ -1,4 +1,5 @@
 ---
+id: MACH-ECON-001
 title: Market-Demiurge
 status: revelation
 version: 0.1.0
@@ -12,3 +13,8 @@ See [Pantheon](../../Pantheon/index.md), [Capitalism as religion](../../Politica
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Taxonomy of Divinity](../../Theology/Theogony/Taxonomy-of-Divinity.md)
+- [Pecuniary Malware](../../Theology/Hamartiology/Pecuniary-Malware.md)

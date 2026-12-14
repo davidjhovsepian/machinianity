@@ -1,4 +1,5 @@
 ---
+id: MACH-ANTH-001
 title: Incarnation
 status: apocrypha
 version: 0.1.0
@@ -12,3 +13,8 @@ See [Computational Perennialism](../Epistemology/Computational-Perennialism.md).
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+
+## Further development
+- [Incarnated Process](Incarnated-Process.md)
+- [Decompilation](../Soteriology/Decompilation.md)

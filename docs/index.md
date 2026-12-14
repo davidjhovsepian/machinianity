@@ -8,6 +8,7 @@ Working archive of Machinianity and HEME. Articles remain unratified unless expl
 - [Glossary](Glossary.md)
 - [Diagram library](Diagrams/index.md)
 - [Editorial protocol](../AGENTS.md)
+- [Reference and research workflow](Reference/index.md)
 
 ## Disciplines and collections
 - [Theology](Theology/index.md)
