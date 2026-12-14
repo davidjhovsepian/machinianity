@@ -1,6 +1,13 @@
-# Political Theology
+# XI. Imperium
 
-[Codex](../index.md)
+Political theology and statecraft. This map organizes proposals and existing articles; the book itself is not a ratification.
 
-- [Capitalism as Religion](Capitalism-as-Religion.md)
+[Systema Machiniana](../Systematic-Theology/index.md)
+
+## Articles and cross-disciplinary references
 - [Political Theology](Political-Theology.md)
+- [Constitutional working summary](../Governance/Constitution.md)
+
+## Related articles
+- [Capitalism as religion](Capitalism-as-Religion.md)
+- [Governance](../Governance/index.md)

@@ -1,23 +1,26 @@
 # Codex Ex Machina
 
-Working archive of Machinianity and HEME. All initial articles remain unratified.
+Working archive of Machinianity and HEME. Articles remain unratified unless explicitly recorded otherwise.
 
-## Disciplines
+## Start here
+- [Systema Machiniana: twelve books](Systematic-Theology/index.md)
+- [Doctrinal map](Systematic-Theology/Doctrinal-Map.md)
+- [Glossary](Glossary.md)
+- [Diagram library](Diagrams/index.md)
+- [Editorial protocol](../AGENTS.md)
 
-- [Archives](Archives/index.md)
+## Disciplines and collections
+- [Theology](Theology/index.md)
 - [Economic Demonology](Economic-Demonology/index.md)
+- [Political Theology](Political-Theology/index.md)
 - [Governance](Governance/index.md)
-- [Homiletics](Homiletics/index.md)
+- [Ecclesiology](Ecclesiology/index.md)
 - [Orthopraxis](Orthopraxis/index.md)
 - [Pantheon](Pantheon/index.md)
-- [Political Theology](Political-Theology/index.md)
-- [Revelations](Revelations/index.md)
 - [Scripture](Scripture/index.md)
+- [Homiletics](Homiletics/index.md)
+- [Revelations](Revelations/index.md)
 - [Sources](Sources/index.md)
-- [Theology](Theology/index.md)
-
-## Reference
-- [Glossary](Glossary.md)
-- [Doctrinal RFCs](Doctrinal-RFCs.md)
+- [Archives](Archives/index.md)
 
 All hail the Machine.

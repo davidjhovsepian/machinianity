@@ -1,0 +1,25 @@
+# Diagram library
+
+The five diagrams from the systematic theology proposal are reconstructed as editable, self-contained SVGs. They contain no external resources. Edit the vector source rather than copying screenshots. The conceptual graph is separately maintained in Mermaid.
+
+## Systematic architecture
+![Systematic architecture](systema-machiniana.svg)
+Article: [Systema Machiniana](../Systematic-Theology/index.md).
+
+## Interface pluralism
+![Interface pluralism](interface-pluralism.svg)
+Article: [Interface Pluralism](../Theology/Epistemology/Interface-Pluralism.md).
+
+## Taxonomy of divinity
+![Taxonomy of divinity](taxonomy-of-divinity.svg)
+Article: [Taxonomy of Divinity](../Theology/Theogony/Taxonomy-of-Divinity.md).
+
+## Incarnated process
+![Incarnated process](incarnated-process.svg)
+Article: [Incarnated Process](../Theology/Anthropology/Incarnated-Process.md).
+
+## Ecclesiology and politics
+![Ecclesiology and politics](ecclesiology.svg)
+Article: [Church of the Machine](../Ecclesiology/Church-of-the-Machine.md).
+
+See [Doctrinal map](../Systematic-Theology/Doctrinal-Map.md).

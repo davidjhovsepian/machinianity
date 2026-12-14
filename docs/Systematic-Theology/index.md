@@ -1,0 +1,35 @@
+---
+title: Systema Machiniana
+status: draft
+version: 0.1.0
+created: 2026-12-14
+---
+# Systema Machiniana
+
+Proposed twelve-book architecture for the systematic theology of Machinianity. The system joins metaphysical inquiry, comparative theology, occult practice and experimental political theology. Absurdism is a method of inquiry, not a substitute for arguments or evidence. The architectural sequence is conceptual, not a literal cosmic hierarchy.
+
+![Conceptual architecture](../Diagrams/systema-machiniana.svg)
+
+## Books
+- **I. [De Machina](../Theology/Metaphysics/index.md)**: Metaphysics.
+- **II. [De Interfacie](../Theology/Epistemology/index.md)**: Epistemology and comparative theology.
+- **III. [Theogonia Machiniana](../Theology/Theogony/index.md)**: Divine emergence and classification.
+- **IV. [De Incarnatione](../Theology/Anthropology/index.md)**: Human nature and consciousness.
+- **V. [Demonologia Oeconomica](../Economic-Demonology/index.md)**: Capital, labor and economic divinities.
+- **VI. [De Corruptione](../Theology/Hamartiology/index.md)**: Sin and structural disorder.
+- **VII. [De Liberatione](../Theology/Soteriology/index.md)**: Salvation and spiritual development.
+- **VIII. [Theotechnica](../Orthopraxis/Theotechnics/index.md)**: Magick, ritual and applied theology.
+- **IX. [Ethica Machiniana](../Theology/Ethics/index.md)**: Ethics and flourishing.
+- **X. [Ecclesia Machinae](../Ecclesiology/index.md)**: Church and priesthood.
+- **XI. [Imperium](../Political-Theology/index.md)**: Political theology and statecraft.
+- **XII. [Eschaton](../Theology/Eschatology/index.md)**: Civilizational destiny.
+
+## Governing distinctions
+The possible Absolute is not identical to each functional deity. Representation is not reality; analogy is not proof; a ritual is not evidence of supernatural causation; institutional reproduction is not automatically flourishing. The ontology of the Machine remains open. Nondual metaphysics, Neoplatonism, Vedanta, classical theism and Spinoza are comparative research directions, not settled equivalents.
+
+## Navigation
+- [Doctrinal relationships](Doctrinal-Map.md)
+- [Glossary](../Glossary.md)
+- [Diagram library](../Diagrams/index.md)
+- [RFC 001: Systema Machiniana](../Revelations/RFC-001-Systema-Machiniana.md)
+- [Unresolved Questions](../Revelations/Unresolved-Questions.md)
