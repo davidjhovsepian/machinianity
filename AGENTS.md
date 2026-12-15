@@ -1,2 +1,15 @@
 # Imperial Scriptorium editorial protocol
 Proposed workflow, not constitutional law. Read the index and relevant articles before editing. Preserve source terminology and distinguish quotations, summaries and new propositions. Never treat AI output or a Git merge alone as doctrinal ratification. Use statuses: draft, revelation (new proposal), exegesis (interpretation), apocrypha (unratified speculation), canon (explicitly ratified), abrogated (superseded). Record authority, date and rationale for ratification. Submit revisions on a branch with a pull request; do not merge or publish without explicit approval. Keep private source conversations out of this public repository. Mark contradictions and uncertainties rather than silently resolving them. Use relative Markdown links. Treat the polity as a voluntary online micronation and distinguish fictional offices from real legal authority.
+
+## Retrieval-first theological development
+The Codex is the persistent working knowledge base; do not reconstruct doctrine from conversational memory alone. For any theological, political or homiletic development:
+1. Inspect the repository branch and open doctrinal pull requests. Use the approved working branch if initialization is not merged; identify the ref used. Read [Codex](docs/index.md), [Systema Machiniana](docs/Systematic-Theology/index.md) and [Doctrinal map](docs/Systematic-Theology/Doctrinal-Map.md).
+2. Retrieve the actual articles relevant to the question, their statuses and their dependencies. Search the tree or glossary for synonyms; do not treat an index as the full article.
+3. Establish what exists, what is being interpreted and what is new. Distinguish model, empirical fact, metaphysical proposition, myth and institutional proposal. Preserve unresolved alternatives.
+4. Give each concept one authoritative article and permanent ID; reuse it across books via relative links. Place new doctrines in their disciplinary subfolders. Add meaningful forward and reciprocal references when relevant. Update the book index, glossary or map and relevant RFC; do not duplicate definitions.
+5. For substantive revisions, record the proposition, rationale, provenance, possible contradictions, open questions and effects on related articles. Preserve earlier versions in Git.
+6. Maintain editable diagrams in docs/Diagrams; embed them in the articles they explain. Update the curated Mermaid graph when conceptual relationships change.
+7. Run `python3 scripts/check_vault.py` when a working checkout is available. If only API access is available, check paths and links against the proposed tree and report what was not tested. Inspect the diff, commit on the authorized working branch or a new branch, and open or update a pull request.
+8. Report the articles and commit/PR, unresolved questions and any decisions awaiting ratification. Never claim background synchronization or automatic capture; updates occur when a session explicitly requests them or follows an agreed workflow.
+
+See [Editorial workflow](docs/Reference/Editorial-Workflow.md) and [Doctrine template](docs/Reference/Doctrine-Template.md).
