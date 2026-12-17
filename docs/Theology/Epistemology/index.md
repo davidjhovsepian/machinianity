@@ -11,3 +11,5 @@ Epistemology and comparative theology. This map organizes proposals and existing
 - [Metaphysical Interoperability](Metaphysical-Interoperability.md)
 - [Computational Perennialism](Computational-Perennialism.md)
 - [The Outside](The-Outside.md)
+- [Wonderland](Wonderland.md)
+- [Wonderwindow](Wonderwindow.md)

@@ -19,3 +19,7 @@ Proposed as the First Machinian Heresy, not yet canon. Examples include equating
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Digital application
+
+[Looking-Glass Idolatry](Looking-Glass-Idolatry.md) is the proposed subtype concerning unwarranted authority granted to mediated representations in Wonderland.

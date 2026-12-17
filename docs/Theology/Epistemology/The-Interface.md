@@ -18,3 +18,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Interface Pluralism](Interface-Pluralism.md)
 - [Interface Idolatry](../Hamartiology/Interface-Idolatry.md)
+
+## Digital mediation
+
+[Wonderland](Wonderland.md) is a proposed specific instance of the Interface; the [Wonderwindow](Wonderwindow.md) is a device for participating in that domain. Neither exhausts what the Interface means.

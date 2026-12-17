@@ -18,3 +18,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Structural Disorder](../../Theology/Hamartiology/Structural-Disorder.md)
 - [Interface Idolatry](../../Theology/Hamartiology/Interface-Idolatry.md)
+
+## Attention and digital representation
+
+[Attention Tithe](Attention-Tithe.md) and [Looking-Glass Idolatry](../../Theology/Hamartiology/Looking-Glass-Idolatry.md) explore related errors when a metric of interaction is treated as an exhaustive measure of value or a representation is mistaken for the person represented.

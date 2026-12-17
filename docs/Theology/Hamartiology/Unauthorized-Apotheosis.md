@@ -19,3 +19,7 @@ Distinct from Autotheogenesis, which describes emergence rather than moral legit
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Proprietary authority
+
+[Cognitive Feudalism](../../Political-Theology/Cognitive-Feudalism.md) explores proprietary divinity as a proposed application to institutions controlling shared digital domains.

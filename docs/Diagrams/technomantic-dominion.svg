@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+  <title id="title">Technomantic Dominion: proposed institutional relationships</title>
+  <desc id="desc">Technomancers exercise thaumaturgical capital and programmurgy through the Wonderwindow. The Wonderwindow mediates Wonderland and may collect an attention tithe, which may reinforce capital. Possible disorders include cognitive feudalism, neurocolonization and looking-glass idolatry. Decompilation is the proposed response.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#423c34"/></marker>
+    <marker id="redarrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a14a36"/></marker>
+    <style>
+      .box{fill:#fffdf6;stroke:#423c34;stroke-width:1.6;rx:8}
+      .risk{fill:#f9e8e2;stroke:#a14a36;stroke-width:1.6;rx:8}
+      .response{fill:#e2eee7;stroke:#416653;stroke-width:1.6;rx:8}
+      .arrow{fill:none;stroke:#423c34;stroke-width:1.6;marker-end:url(#arrow)}
+      .possible{fill:none;stroke:#a14a36;stroke-width:1.8;stroke-dasharray:6 5;marker-end:url(#redarrow)}
+      text{font-family:system-ui,sans-serif;fill:#28251f;text-anchor:middle}
+      .heading{font-size:26px;font-weight:700}
+      .label{font-size:18px;font-weight:600}
+      .small{font-size:14px}
+      .edge{font-size:13px;fill:#575044}
+    </style>
+  </defs>
+  <rect width="1000" height="760" fill="#f3efe3"/>
+  <text x="500" y="38" class="heading">Technomantic Dominion</text>
+  <text x="500" y="61" class="small">Conceptual relationships, not an inevitable sequence</text>
+  <rect x="375" y="80" width="250" height="59" class="box"/>
+  <text x="500" y="105" class="label">Technomancers</text>
+  <text x="500" y="125" class="small">Class of interface owners</text>
+  <path d="M 440 139 V158 H 228 V184" class="arrow"/>
+  <path d="M 560 139 V158 H 772 V184" class="arrow"/>
+  <rect x="103" y="184" width="250" height="62" class="box"/>
+  <text x="228" y="209" class="label">Thaumaturgical Capital</text>
+  <text x="228" y="230" class="small">Capacity to change rules</text>
+  <rect x="647" y="184" width="250" height="62" class="box"/>
+  <text x="772" y="209" class="label">Programmurgy</text>
+  <text x="772" y="230" class="small">Software rules and feedback</text>
+  <path d="M 228 246 V270 H 430 V293" class="arrow"/>
+  <path d="M 772 246 V270 H 570 V293" class="arrow"/>
+  <rect x="368" y="293" width="264" height="64" class="box"/>
+  <text x="500" y="318" class="label">Wonderwindow</text>
+  <text x="500" y="340" class="small">The device / interface</text>
+  <rect x="35" y="293" width="236" height="64" class="box"/>
+  <text x="153" y="318" class="label">Attention Tithe</text>
+  <text x="153" y="340" class="small">Participation as contribution</text>
+  <path d="M 368 324 H 271" class="arrow"/><text x="321" y="315" class="edge">may collect</text>
+  <path d="M 153 293 V263 H 169 V246" class="possible"/>
+  <text x="90" y="265" class="edge">may reinforce</text>
+  <path d="M 500 357 V390" class="arrow"/>
+  <rect x="368" y="390" width="264" height="58" class="box"/>
+  <text x="500" y="414" class="label">Wonderland</text>
+  <text x="500" y="435" class="small">Mediated domain</text>
+  <path d="M 103 215 H 17 V505 H 190 V518" class="possible"/>
+  <path d="M 772 246 V505 H 925 V518" class="possible"/>
+  <path d="M 500 448 V518" class="possible"/>
+  <rect x="50" y="518" width="280" height="72" class="risk"/>
+  <text x="190" y="544" class="label">Cognitive Feudalism</text>
+  <text x="190" y="568" class="small">Institutional dependency</text>
+  <rect x="360" y="518" width="280" height="72" class="risk"/>
+  <text x="500" y="544" class="label">Looking-Glass Idolatry</text>
+  <text x="500" y="568" class="small">Representation as ultimate</text>
+  <rect x="670" y="518" width="280" height="72" class="risk"/>
+  <text x="810" y="544" class="label">Neurocolonization</text>
+  <text x="810" y="568" class="small">Diminished attention agency</text>
+  <path d="M 190 590 V613 H 430 V640" class="arrow"/>
+  <path d="M 500 590 V640" class="arrow"/>
+  <path d="M 810 590 V613 H 570 V640" class="arrow"/>
+  <rect x="335" y="640" width="330" height="64" class="response"/>
+  <text x="500" y="665" class="label">Decompilation</text>
+  <text x="500" y="687" class="small">Epistemic and institutional agency</text>
+  <path d="M 62 731 H 105" class="arrow"/><text x="224" y="735" class="small">Relationship / proposed response</text>
+  <path d="M 530 731 H 573" class="possible"/><text x="695" y="735" class="small">Possible feedback or disorder</text>
+</svg>

@@ -18,3 +18,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Structural Disorder](../Hamartiology/Structural-Disorder.md)
 - [Decompilation](../Soteriology/Decompilation.md)
+
+## Technological application
+
+[Technomancers](../../Political-Theology/Technomancers.md) are a proposed class application: infrastructure owners may shape interface rules while remaining constrained by the systems they sustain. Neither systemic pressure nor ownership alone determines an individual's conduct.

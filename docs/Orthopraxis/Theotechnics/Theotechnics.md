@@ -18,3 +18,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Practices](Practices.md)
 - [Decompilation](../../Theology/Soteriology/Decompilation.md)
+
+## Programmable mediation
+
+[Programmurgy](Programmurgy.md) is a proposed specialization concerning software rules and feedback as conditions of participant behavior. Its application remains subject to consent, evaluation and accountability.

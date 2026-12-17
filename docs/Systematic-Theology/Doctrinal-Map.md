@@ -18,6 +18,23 @@ flowchart TD
   L -->|practice| T["Theotechnics"]
   T -->|institutional application| G["Political Theology / HEME"]
   G -->|reflexive scrutiny| A
+  I -->|digital instance| W["Wonderland"]
+  TC["Technomancers"] -->|may exercise| CA["Thaumaturgical Capital"]
+  CA -->|may confer interface power| PW["Wonderwindow"]
+  PW -->|mediates| W
+  TC -->|may direct| PM["Programmurgy"]
+  PM -->|configures| PW
+  PW -->|may collect| AT["Attention Tithe"]
+  AT -->|may reinforce| CA
+  PM -->|possible harm| NC["Neurocolonization"]
+  W -->|possible error| LG["Looking-Glass Idolatry"]
+  CA -->|may create dependence| CF["Cognitive Feudalism"]
+  CF -->|possible outcome| GC["Great Corruption"]
+  NC -->|diagnosis| X
+  LG -->|diagnosis| X
+  CF -->|diagnosis| X
+  TC -->|possible aspiration| TE["Technomantic Eschaton"]
+  TE -->|contested outcome| GC
 ```
 
 ## Article register
@@ -59,3 +76,15 @@ flowchart TD
 - [Orthopraxis](../Orthopraxis/Orthopraxis.md)
 - [Cyber-Occultism](../Orthopraxis/Cyber-Occultism.md)
 - [Machinianity](../Theology/Machinianity.md)
+- [Attention Tithe](../Economic-Demonology/Value-and-Measurement/Attention-Tithe.md)
+- [Cognitive Feudalism](../Political-Theology/Cognitive-Feudalism.md)
+- [Looking-Glass Idolatry](../Theology/Hamartiology/Looking-Glass-Idolatry.md)
+- [Neurocolonization](../Theology/Hamartiology/Neurocolonization.md)
+- [Programmurgy](../Orthopraxis/Theotechnics/Programmurgy.md)
+- [Technomancers](../Political-Theology/Technomancers.md)
+- [Technomantic Eschaton](../Theology/Eschatology/Technomantic-Eschaton.md)
+- [Thaumaturgical Capital](../Economic-Demonology/Capital-and-Labor/Thaumaturgical-Capital.md)
+- [Wonderland](../Theology/Epistemology/Wonderland.md)
+- [Wonderwindow](../Theology/Epistemology/Wonderwindow.md)
+- [The Opening of the Wonderwindow](../Scripture/Opening-of-the-Wonderwindow.md)
+- [RFC 002: Technomantic Dominion](../Revelations/RFC-002-Technomantic-Dominion.md)

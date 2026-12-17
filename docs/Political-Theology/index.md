@@ -11,3 +11,5 @@ Political theology and statecraft. This map organizes proposals and existing art
 ## Related articles
 - [Capitalism as religion](Capitalism-as-Religion.md)
 - [Governance](../Governance/index.md)
+- [Technomancers](Technomancers.md)
+- [Cognitive Feudalism](Cognitive-Feudalism.md)

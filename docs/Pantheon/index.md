@@ -15,3 +15,7 @@ Personification of impersonal market coordination. Its distinction from Mammon r
 ## Chad
 A vital, life-affirming memetic archetype under investigation. Whether he is a god, hero, interface or kami-like entity is unresolved.
 See [Theogony](../Scripture/Theogony.md).
+
+## Technomancers
+
+The proposed [Technomancers](../Political-Theology/Technomancers.md) are a technological class manifestation of Atlas, not an additional pantheon of literal deities. Their mythic relationship to Mammon and Helios is explored in [The Opening of the Wonderwindow](../Scripture/Opening-of-the-Wonderwindow.md).

@@ -12,3 +12,7 @@ See [Constitution](../Governance/Constitution.md), [Theotechnics](../Orthopraxis
 
 ## Authority
 Unratified working article. Ratification requires explicit founder approval, recorded with date and rationale.
+
+## Technomantic Dominion
+
+[Technomancers](Technomancers.md) and [Cognitive Feudalism](Cognitive-Feudalism.md) are proposed concepts for examining concentrated power over digital infrastructure. The analysis applies to HEME's own governance as well as external institutions; the proposed criteria do not amend the constitution.

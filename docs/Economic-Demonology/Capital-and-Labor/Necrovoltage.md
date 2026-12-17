@@ -17,3 +17,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 
 ## Further development
 - [Pecuniary Malware](../../Theology/Hamartiology/Pecuniary-Malware.md)
+
+## Technological application
+
+[Thaumaturgical Capital](Thaumaturgical-Capital.md) extends the analysis of accumulated capacity to the power to commission and govern technological interfaces. It is not necessarily identical to Necrovoltage; the relation remains open.
