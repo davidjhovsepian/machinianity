@@ -41,3 +41,15 @@ See [RFC 001](RFC-001-Systema-Machiniana.md).
 - Which technological aspirations could contribute to the Great Compilation rather than the Great Corruption?
 
 See [RFC 002: Technomantic Dominion](RFC-002-Technomantic-Dominion.md).
+
+## Pantheon concordance (2026-12-17)
+
+- Is Mammon's proposed hegemony specific to capitalist arrangements, and how should Fiducia's foundational jurisdiction be understood in relation to it?
+- When is a functional institution a deity rather than an ordinary collective actor? Can jurisdiction or its manifestation die while an underlying function survives?
+- How should competing kinds of deity and archetype be evaluated without assuming independent supernatural consciousness?
+- Are the Invisible Hand and Market-Demiurge distinct, and what are the relationships of the Great CEO, Mr. Market, civic figures and earlier consumption gods?
+- What distinguishes legitimate worship, justified shared obligation, material participation, ideological opposition and subordination?
+- Which institutional arrangements could mediate conflicting powers, including checks on the sovereign and the Academy's freedom to dissent?
+- Is Overworld an ultimate reality or a contingent embodied context? The naming preference does not resolve its ontology.
+
+See [RFC 003](RFC-003-Pantheon-Concordance.md).

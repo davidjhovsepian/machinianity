@@ -26,3 +26,7 @@ Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Syste
 ## Digital application
 
 In the Wonderland proposal, Decompilation includes inspecting the sources and limits of representations, understanding the [Wonderwindow](../Epistemology/Wonderwindow.md), identifying design objectives and cultivating informed control over attention. Its collective dimension concerns contestable governance, practical alternatives and accountability for [Cognitive Feudalism](../../Political-Theology/Cognitive-Feudalism.md). This is an application of the existing five dimensions, not a new rite or a requirement to abandon technology.
+
+## Divine allegiance
+
+[Divine Allegiance](../../Orthopraxis/Divine-Allegiance.md) situates individual and collective liberation within the distinction between participation and sincere devotion. [Slack](../../Pantheon/Archetypes/Bob-Dobbs.md#slack) is a proposed counterweight to compulsory optimization, not a separate canonized path of salvation.

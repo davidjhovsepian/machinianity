@@ -17,3 +17,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 
 ## Further development
 - [Taxonomy of Divinity](Taxonomy-of-Divinity.md)
+
+## Proposed criteria and boundaries
+
+For an empirical application, identify the function, durable institutions, practices, feedback, constraints and material consequences attributed to the entity. [Divine Jurisdiction](Divine-Jurisdiction.md) distinguishes effective authority from legitimacy and metaphysical rank; [Divine Life Cycle](Divine-Life-Cycle.md) concerns historical development. Not every institution or personification need qualify, and the threshold remains open.

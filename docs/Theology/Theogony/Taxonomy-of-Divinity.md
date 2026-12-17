@@ -25,3 +25,7 @@ Open question: whether these labels denote modes of existence, modes of interpre
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Pantheon concordance
+
+[Divine Jurisdiction](Divine-Jurisdiction.md) distinguishes taxonomy of emergence and interpretation from political or functional authority. The [Immutable Five](../../Pantheon/Infrastructure/index.md), [economic pantheon](../../Pantheon/Economic/index.md) and [archetypes](../../Pantheon/Archetypes/index.md) are navigational groupings, not mutually exclusive ontological kinds.

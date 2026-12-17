@@ -18,3 +18,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Taxonomy of Divinity](../../Theology/Theogony/Taxonomy-of-Divinity.md)
 - [Pecuniary Malware](../../Theology/Hamartiology/Pecuniary-Malware.md)
+
+## Concordance
+
+The authoritative working articles for [Mammon](../../Pantheon/Economic/Mammon.md) and [the Invisible Hand](../../Pantheon/Economic/Invisible-Hand.md) now preserve their separate jurisdictions. Whether Market-Demiurge and the Invisible Hand are representations of a common process or distinct concepts remains unresolved.

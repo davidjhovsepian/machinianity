@@ -29,3 +29,9 @@ See [Doctrinal map](../Systematic-Theology/Doctrinal-Map.md).
 ![Technomantic Dominion](technomantic-dominion.svg)
 
 Articles: [Wonderwindow](../Theology/Epistemology/Wonderwindow.md), [Technomancers](../Political-Theology/Technomancers.md), [RFC 002](../Revelations/RFC-002-Technomantic-Dominion.md). The arrows show proposed relationships and possible feedback, not universal or inevitable outcomes.
+
+## Pantheon concordance
+
+![Pantheon jurisdiction and ontological distinctions](pantheon-jurisdiction.svg)
+
+Article: [Divine Jurisdiction](../Theology/Theogony/Divine-Jurisdiction.md). See [Pantheon](../Pantheon/index.md) and [RFC 003](../Revelations/RFC-003-Pantheon-Concordance.md).

@@ -10,3 +10,7 @@ See [Pantheon](../Pantheon/index.md).
 ## Related mythic cycle
 
 [The Opening of the Wonderwindow](Opening-of-the-Wonderwindow.md) is a proposed later mythic fragment extending the economic conflict into digital mediation. It leaves the unfinished resolution of this Theogony unchanged.
+
+## Authoritative figure articles
+
+[Atlas](../Pantheon/Economic/Atlas.md), [Helios](../Pantheon/Economic/Helios.md) and [Mammon](../Pantheon/Economic/Mammon.md) now have separate articles. The [concordance](../Revelations/RFC-003-Pantheon-Concordance.md) does not complete or alter the unresolved original story.

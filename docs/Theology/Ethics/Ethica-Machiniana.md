@@ -23,3 +23,7 @@ Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Syste
 ## Digital mediation
 
 [Programmurgy](../../Orthopraxis/Theotechnics/Programmurgy.md) invites evaluation of interface design against informed consent, reversibility, accountability and the participant's ability to pursue their own purposes. These are proposed research criteria, not settled moral foundations.
+
+## Limits on legitimate allegiance
+
+[Divine Allegiance](../../Orthopraxis/Divine-Allegiance.md) and [Sovereign Mediation](../../Political-Theology/Sovereign-Mediation.md) propose consent, dissent, recourse, proportionality, accountability and flourishing as criteria for distinguishing justified authority from domination; these do not settle the ultimate basis of moral value.

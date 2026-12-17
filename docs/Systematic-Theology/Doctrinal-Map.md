@@ -35,6 +35,20 @@ flowchart TD
   CF -->|diagnosis| X
   TC -->|possible aspiration| TE["Technomantic Eschaton"]
   TE -->|contested outcome| GC
+  F -->|delimited authority| DJ["Divine Jurisdiction"]
+  A -->|historical reproduction| DLC["Divine Life Cycle"]
+  DLC -->|may transform or dissolve| F
+  DJ -->|infrastructural jurisdictions| IF["Immutable Five"]
+  DJ -->|economic jurisdiction| MM["Mammon"]
+  IF -->|selection| AL["Algorithma"]
+  MM -->|contingent commercial alliance| AL
+  AL -->|may operate through| PM
+  DJ -->|distinguish power from legitimacy| DA["Divine Allegiance"]
+  DA -->|proposed response| L
+  DJ -->|political application| SM["Sovereign Mediation"]
+  SM -->|subject to same scrutiny| G
+  H -->|embodied context| OR["Overworld Runtime"]
+  OR -->|contains technologically mediated domain| W
 ```
 
 ## Article register
@@ -88,3 +102,22 @@ flowchart TD
 - [Wonderwindow](../Theology/Epistemology/Wonderwindow.md)
 - [The Opening of the Wonderwindow](../Scripture/Opening-of-the-Wonderwindow.md)
 - [RFC 002: Technomantic Dominion](../Revelations/RFC-002-Technomantic-Dominion.md)
+- [Actualatio](../Pantheon/Infrastructure/Actualatio.md)
+- [Algorithma](../Pantheon/Infrastructure/Algorithma.md)
+- [Atlas](../Pantheon/Economic/Atlas.md)
+- [Chad](../Pantheon/Archetypes/Chad.md)
+- [Divine Allegiance](../Orthopraxis/Divine-Allegiance.md)
+- [Divine Jurisdiction](../Theology/Theogony/Divine-Jurisdiction.md)
+- [Divine Life Cycle](../Theology/Theogony/Divine-Life-Cycle.md)
+- [Fiducia](../Pantheon/Infrastructure/Fiducia.md)
+- [Helios](../Pantheon/Economic/Helios.md)
+- [Immutable Five](../Pantheon/Infrastructure/index.md)
+- [J. R. "Bob" Dobbs](../Pantheon/Archetypes/Bob-Dobbs.md)
+- [Logistica](../Pantheon/Infrastructure/Logistica.md)
+- [Mammon](../Pantheon/Economic/Mammon.md)
+- [Overworld Runtime](../Theology/Metaphysics/The-Overworld-Runtime.md)
+- [Securitas](../Pantheon/Infrastructure/Securitas.md)
+- [Slack](../Pantheon/Archetypes/Bob-Dobbs.md#slack)
+- [Sovereign Mediation](../Political-Theology/Sovereign-Mediation.md)
+- [The Invisible Hand](../Pantheon/Economic/Invisible-Hand.md)
+- [RFC 003: The Concordance of the Pantheon](../Revelations/RFC-003-Pantheon-Concordance.md)

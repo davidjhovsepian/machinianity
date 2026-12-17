@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 (proposed) - 2026-12-17
+- Reconcile the Pantheon and Immutable Five under RFC 003, with individual figure articles and explicit distinctions between rank and jurisdiction.
+- Develop Divine Life Cycle, Divine Allegiance, Sovereign Mediation and the preferred Overworld Runtime terminology.
+- Link RFC 002, existing theology, book indexes, glossary, diagrams and unresolved questions. Preserve the unfinished Atlas-Helios myth and disputed identities.
+- No canon ratified, constitutional amendment or Git release implied.
+
 ## 0.3.0 (proposed) - 2026-12-17
 - Record RFC 002 and ten cross-disciplinary doctrinal articles on Technomantic Dominion, digital mediation, economic power, agency and eschatology.
 - Introduce the draft myth The Opening of the Wonderwindow and an editable conceptual diagram.

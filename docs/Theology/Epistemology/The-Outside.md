@@ -19,3 +19,7 @@ Spawn conditions, skill trees, permissions and quests can illuminate inherited c
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Terminological distinction
+
+[Overworld Runtime](../Metaphysics/The-Overworld-Runtime.md) is the preferred term for the embodied realm in the Wonderland myth. The Outside remains an interpretive register and source of game-mechanics analogies, not a second cosmic location.
