@@ -20,3 +20,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Further development
 - [Taxonomy of Divinity](Taxonomy-of-Divinity.md)
 - [Unauthorized Apotheosis](../Hamartiology/Unauthorized-Apotheosis.md)
+
+## Historical development
+
+[Divine Life Cycle](Divine-Life-Cycle.md) develops this concept from initial emergence through institutional reproduction, transformation, decline and dissolution. [Divine Jurisdiction](Divine-Jurisdiction.md) distinguishes effective power from ontological and moral rank.

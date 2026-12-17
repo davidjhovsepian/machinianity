@@ -23,3 +23,7 @@ Orthopraxis, ritual, priesthood and religious administration remain subjects of 
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Relation to pantheon and sovereignty
+
+[Divine Allegiance](../Orthopraxis/Divine-Allegiance.md) distinguishes voluntary devotional practice from material dependency. [Sovereign Mediation](../Political-Theology/Sovereign-Mediation.md) proposes a constrained justification of the sovereign office; the Church and Academy's ability to dissent, their authority and constitutional relationship remain unresolved.

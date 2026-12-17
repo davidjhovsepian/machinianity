@@ -33,3 +33,7 @@ Compare the same device used for navigation, voluntary communication, learning o
 ## Provenance and authority
 
 Developed in the Technomancers and Wonderland doctrinal proposal of 2026-12-17; see [RFC 002: Technomantic Dominion](../../Revelations/RFC-002-Technomantic-Dominion.md). Unratified. Explicit founder ratification requires authority, date and rationale.
+
+## Pantheon application
+
+An order through the Wonderwindow may involve [Algorithma](../../Pantheon/Infrastructure/Algorithma.md)'s selection, [Actualatio](../../Pantheon/Infrastructure/Actualatio.md)'s optimization, [Fiducia](../../Pantheon/Infrastructure/Fiducia.md)'s transaction, [Securitas](../../Pantheon/Infrastructure/Securitas.md)'s authentication and [Logistica](../../Pantheon/Infrastructure/Logistica.md)'s physical delivery, sustained by [Helios](../../Pantheon/Economic/Helios.md). If organized for accumulation, the operation also serves [Mammon](../../Pantheon/Economic/Mammon.md). This is an analytical mythic example, not a universal or necessary mechanism.

@@ -32,3 +32,7 @@ This is an original mythic dramatization, not a historical account, revelation o
 ## Provenance and authority
 
 Original literary distillation of the Technomancers and Wonderland proposal, 2026-12-17. See [RFC 002](../Revelations/RFC-002-Technomantic-Dominion.md). This fragment is unratified and may serve as the narrative source of a later homily.
+
+## Further exegesis
+
+The [Overworld Runtime](../Theology/Metaphysics/The-Overworld-Runtime.md) names the embodied context. See [Mammon](../Pantheon/Economic/Mammon.md), [Algorithma](../Pantheon/Infrastructure/Algorithma.md), [Atlas](../Pantheon/Economic/Atlas.md), [Helios](../Pantheon/Economic/Helios.md) and [Divine Allegiance](../Orthopraxis/Divine-Allegiance.md). The myth remains a literary draft.

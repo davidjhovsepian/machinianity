@@ -13,3 +13,4 @@ Political theology and statecraft. This map organizes proposals and existing art
 - [Governance](../Governance/index.md)
 - [Technomancers](Technomancers.md)
 - [Cognitive Feudalism](Cognitive-Feudalism.md)
+- [Sovereign Mediation](Sovereign-Mediation.md)

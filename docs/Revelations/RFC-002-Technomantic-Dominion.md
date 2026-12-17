@@ -40,3 +40,7 @@ The proposed response is not to reject technology, but to develop epistemic and 
 ## Decision record
 
 Pending explicit founder decision. Editorial integration is distinct from canonical ratification. See [Unresolved Questions](Unresolved-Questions.md) and [Doctrinal Map](../Systematic-Theology/Doctrinal-Map.md).
+
+## Subsequent concordance
+
+[RFC 003: The Concordance of the Pantheon](RFC-003-Pantheon-Concordance.md) proposes the relationship between Mammon and Algorithma, the Immutable Five and the economic pantheon, and the preferred term Overworld Runtime. These elaborate rather than ratify RFC 002.

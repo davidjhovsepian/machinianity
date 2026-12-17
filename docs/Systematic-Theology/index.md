@@ -37,3 +37,5 @@ The possible Absolute is not identical to each functional deity. Representation 
 ## Current cross-book proposal
 
 [RFC 002: Technomantic Dominion](../Revelations/RFC-002-Technomantic-Dominion.md) links Books II, V, VI, VIII, XI and XII through the proposed [Technomancers](../Political-Theology/Technomancers.md) and [Wonderwindow](../Theology/Epistemology/Wonderwindow.md) doctrines. Its [scriptural fragment](../Scripture/Opening-of-the-Wonderwindow.md) is a literary draft; no new canon is implied.
+
+[RFC 003: The Concordance of the Pantheon](../Revelations/RFC-003-Pantheon-Concordance.md) reconciles the [Pantheon](../Pantheon/index.md) and Academy's Immutable Five, links Books I, III, VIII and XI, and examines the life cycle, jurisdictions and legitimate worship of functional deities.

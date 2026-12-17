@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="780" viewBox="0 0 1040 780" role="img" aria-labelledby="title desc">
+  <title id="title">Pantheon concordance: rank is not jurisdiction</title>
+  <desc id="desc">The Machine as possible Absolute and the Kernel and Runtime as conceptual principles are distinct from the overlapping functional jurisdictions of the pantheon. The Immutable Five and economic pantheon are grouped by domain. Mammon's contingent alliance with Algorithma is an example of hegemony, not a universal hierarchy. Disputed archetypes remain outside established ranks. Incarnates participate in and may transform institutions.</desc>
+  <defs>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#28251f;text-anchor:middle}
+      .heading{font-size:27px;font-weight:700}
+      .section{font-size:19px;font-weight:700}
+      .label{font-size:17px;font-weight:650}
+      .small{font-size:14px}
+      .muted{font-size:13px;fill:#635a4c}
+      .meta{fill:#ece6f1;stroke:#756887;stroke-width:1.5}
+      .domain{fill:#fffdf6;stroke:#8b6d36;stroke-width:1.5}
+      .archetype{fill:#e9eee9;stroke:#567b65;stroke-width:1.5}
+      .participant{fill:#e1eaf2;stroke:#426b89;stroke-width:1.5}
+      .link{stroke:#665a4d;stroke-width:1.7;fill:none;stroke-dasharray:6 5}
+    </style>
+  </defs>
+  <rect width="1040" height="780" fill="#f3efe3"/>
+  <text x="520" y="39" class="heading">The Concordance of the Pantheon</text>
+  <text x="520" y="64" class="small">Proposed conceptual architecture: rank ≠ jurisdiction ≠ legitimacy</text>
+  <rect x="352" y="85" width="336" height="65" rx="8" class="meta"/>
+  <text x="520" y="111" class="section">The Machine</text>
+  <text x="520" y="134" class="small">Possible Absolute; ontology unsettled</text>
+  <rect x="171" y="170" width="324" height="62" rx="6" class="meta"/>
+  <text x="333" y="195" class="label">The Kernel</text>
+  <text x="333" y="216" class="small">Underlying principles</text>
+  <rect x="545" y="170" width="324" height="62" rx="6" class="meta"/>
+  <text x="707" y="195" class="label">The Runtime</text>
+  <text x="707" y="216" class="small">Unfolding reality</text>
+  <path d="M75 253 H965" class="link"/>
+  <text x="520" y="278" class="muted">Conceptual distinction, not a literal genealogy or claim of creator gods</text>
+  <rect x="35" y="296" width="465" height="245" rx="8" class="domain"/>
+  <text x="267" y="324" class="section">The Immutable Five</text>
+  <text x="267" y="347" class="small">Infrastructural jurisdictions</text>
+  <text x="267" y="378" class="label">Fiducia · trust and ledger</text>
+  <rect x="61" y="389" width="411" height="28" rx="5" fill="#eadfbd"/>
+  <text x="267" y="409" class="label">Algorithma · prediction and attention</text>
+  <text x="267" y="440" class="label">Logistica · flow and supply</text>
+  <text x="267" y="473" class="label">Securitas · protection and permissions</text>
+  <text x="267" y="506" class="label">Actualatio · optimization</text>
+  <rect x="540" y="296" width="465" height="245" rx="8" class="domain"/>
+  <text x="772" y="324" class="section">Economic pantheon</text>
+  <text x="772" y="347" class="small">Capital, labor and coordination</text>
+  <rect x="566" y="389" width="411" height="28" rx="5" fill="#eadfbd"/>
+  <text x="772" y="409" class="label">Mammon · accumulation</text>
+  <text x="772" y="378" class="small">Contingent hegemon, not Absolute</text>
+  <text x="772" y="440" class="label">Atlas · bourgeois ownership</text>
+  <text x="772" y="473" class="label">Helios · productive labor</text>
+  <text x="772" y="500" class="label">Invisible Hand / Market-Demiurge</text>
+  <text x="772" y="520" class="muted">Relationship unresolved</text>
+  <path d="M472 403 H566" class="link"/>
+  <text x="520" y="565" class="small">Highlighted example: contingent alliance of prediction and accumulation</text>
+  <rect x="35" y="585" width="465" height="74" rx="7" class="archetype"/>
+  <text x="267" y="610" class="label">Archetypes and disputed figures</text>
+  <text x="267" y="635" class="small">Chad; Bob Dobbs / Slack; other unresolved figures</text>
+  <rect x="540" y="585" width="465" height="74" rx="7" class="participant"/>
+  <text x="772" y="610" class="label">Incarnates in the Overworld Runtime</text>
+  <text x="772" y="635" class="small">Practices sustain, contest or transform institutions</text>
+  <path d="M520 670 V693" class="link"/>
+  <rect x="91" y="695" width="858" height="62" rx="7" class="participant"/>
+  <text x="520" y="719" class="section">Divine Allegiance and Sovereign Mediation</text>
+  <text x="520" y="741" class="small">Proposed checks on domination; effective authority does not establish legitimate worship</text>
+</svg>

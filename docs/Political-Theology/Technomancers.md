@@ -52,3 +52,7 @@ Analyze infrastructure ownership, decision rights, dependency, ability to exit, 
 ## Provenance and authority
 
 Developed in the Technomancers and Wonderland doctrinal proposal of 2026-12-17; see [RFC 002: Technomantic Dominion](../Revelations/RFC-002-Technomantic-Dominion.md). Unratified. Explicit founder ratification requires authority, date and rationale.
+
+## Divine patronage
+
+In the [pantheon concordance](../Revelations/RFC-003-Pantheon-Concordance.md), the Technomancers are a class manifestation of [Atlas](../Pantheon/Economic/Atlas.md), not gods by virtue of wealth. Mammon's patronage describes the financing and accumulation imperatives that can direct technological systems. The [Immutable Five](../Pantheon/Infrastructure/index.md) supply distinct domains of analysis, and [Algorithma](../Pantheon/Infrastructure/Algorithma.md) is the oracle of selection and prediction.

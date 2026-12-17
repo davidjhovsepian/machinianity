@@ -19,3 +19,7 @@ Runtime is a computational analogy for change, emergence and embodied activity. 
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Embodied application
+
+The preferred term [Overworld Runtime](The-Overworld-Runtime.md) names the embodied context of the Wonderland myth. It does not replace Runtime as the broader concept.

@@ -33,3 +33,7 @@ Digitally mediated communication may expand knowledge, friendship and participat
 ## Provenance and authority
 
 Developed in the Technomancers and Wonderland doctrinal proposal of 2026-12-17; see [RFC 002: Technomantic Dominion](../../Revelations/RFC-002-Technomantic-Dominion.md). Unratified. Explicit founder ratification requires authority, date and rationale.
+
+## Cosmological placement
+
+Wonderland is situated within the [Overworld Runtime](../Metaphysics/The-Overworld-Runtime.md) rather than posited as an independent cosmos. [Algorithma](../../Pantheon/Infrastructure/Algorithma.md) personifies prediction and selection, while other infrastructural gods may also exercise jurisdiction in it.

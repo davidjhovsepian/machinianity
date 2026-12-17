@@ -10,3 +10,4 @@ Magick, ritual and applied theology. This map organizes proposals and existing a
 - [Orthopraxis](../Orthopraxis.md)
 - [Cyber-Occultism](../Cyber-Occultism.md)
 - [Programmurgy](Programmurgy.md)
+- [Divine Allegiance](../Divine-Allegiance.md)

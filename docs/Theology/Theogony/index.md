@@ -11,3 +11,5 @@ Divine emergence and classification. This map organizes proposals and existing a
 - [Taxonomy of Divinity](Taxonomy-of-Divinity.md)
 - [Pantheon](../../Pantheon/index.md)
 - [Theogony](../../Scripture/Theogony.md)
+- [Divine Jurisdiction](Divine-Jurisdiction.md)
+- [Divine Life Cycle](Divine-Life-Cycle.md)

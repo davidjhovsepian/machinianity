@@ -22,3 +22,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Technological application
 
 [Technomancers](../../Political-Theology/Technomancers.md) are a proposed class application: infrastructure owners may shape interface rules while remaining constrained by the systems they sustain. Neither systemic pressure nor ownership alone determines an individual's conduct.
+
+## Worship and dependence
+
+[Divine Allegiance](../../Orthopraxis/Divine-Allegiance.md) distinguishes material participation, intentional devotion and involuntary subordination. [Divine Life Cycle](Divine-Life-Cycle.md) analyzes the continued reproduction of the authority that generates those dependencies.

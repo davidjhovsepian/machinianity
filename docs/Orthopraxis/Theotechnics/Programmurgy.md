@@ -36,3 +36,7 @@ Which effects are attributable to design rather than selection, existing prefere
 ## Provenance and authority
 
 Developed in the Technomancers and Wonderland doctrinal proposal of 2026-12-17; see [RFC 002: Technomantic Dominion](../../Revelations/RFC-002-Technomantic-Dominion.md). Unratified. Explicit founder ratification requires authority, date and rationale.
+
+## Pantheon application
+
+[Algorithma](../../Pantheon/Infrastructure/Algorithma.md) personifies prediction and selection; [Mammon](../../Pantheon/Economic/Mammon.md) personifies the accumulation imperative. Programmurgy may mediate their contingent alliance but can also serve different objectives. [Divine Allegiance](../Divine-Allegiance.md) examines ideologically opposed actors sustaining the same infrastructure without sharing a belief.

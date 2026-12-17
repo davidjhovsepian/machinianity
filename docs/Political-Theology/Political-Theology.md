@@ -16,3 +16,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Technomantic Dominion
 
 [Technomancers](Technomancers.md) and [Cognitive Feudalism](Cognitive-Feudalism.md) are proposed concepts for examining concentrated power over digital infrastructure. The analysis applies to HEME's own governance as well as external institutions; the proposed criteria do not amend the constitution.
+
+## Mediation of divine jurisdiction
+
+[Sovereign Mediation](Sovereign-Mediation.md) proposes a justification for a constrained sovereign office through the adjudication of competing functional powers. The proposal is subject to human flourishing, oversight and the same critique of domination. It does not amend the constitutional working summary.
