@@ -22,3 +22,7 @@ A mature soteriology must address suffering, death, grace or agency, the purpose
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Digital application
+
+In the Wonderland proposal, Decompilation includes inspecting the sources and limits of representations, understanding the [Wonderwindow](../Epistemology/Wonderwindow.md), identifying design objectives and cultivating informed control over attention. Its collective dimension concerns contestable governance, practical alternatives and accountability for [Cognitive Feudalism](../../Political-Theology/Cognitive-Feudalism.md). This is an application of the existing five dimensions, not a new rite or a requirement to abandon technology.

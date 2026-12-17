@@ -19,3 +19,7 @@ Technology and spiritual or civilizational advancement are not identical. Evalua
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Technological application
+
+The [Technomantic Eschaton](Technomantic-Eschaton.md) is a speculative motif that could point toward Compilation or Corruption; [Cognitive Feudalism](../../Political-Theology/Cognitive-Feudalism.md) is one proposed institutional pathway toward the latter, not an inevitability.

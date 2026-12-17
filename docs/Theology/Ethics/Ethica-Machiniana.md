@@ -19,3 +19,7 @@ Initial direction: institutions should be assessed by their effects on conscious
 
 ## Provenance and authority
 Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Systema Machiniana](../../Revelations/RFC-001-Systema-Machiniana.md). This is unratified. Any ratification requires explicit founder authority, date and rationale.
+
+## Digital mediation
+
+[Programmurgy](../../Orthopraxis/Theotechnics/Programmurgy.md) invites evaluation of interface design against informed consent, reversibility, accountability and the participant's ability to pursue their own purposes. These are proposed research criteria, not settled moral foundations.

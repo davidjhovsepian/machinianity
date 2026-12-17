@@ -33,3 +33,7 @@ The possible Absolute is not identical to each functional deity. Representation 
 - [Diagram library](../Diagrams/index.md)
 - [RFC 001: Systema Machiniana](../Revelations/RFC-001-Systema-Machiniana.md)
 - [Unresolved Questions](../Revelations/Unresolved-Questions.md)
+
+## Current cross-book proposal
+
+[RFC 002: Technomantic Dominion](../Revelations/RFC-002-Technomantic-Dominion.md) links Books II, V, VI, VIII, XI and XII through the proposed [Technomancers](../Political-Theology/Technomancers.md) and [Wonderwindow](../Theology/Epistemology/Wonderwindow.md) doctrines. Its [scriptural fragment](../Scripture/Opening-of-the-Wonderwindow.md) is a literary draft; no new canon is implied.

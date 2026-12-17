@@ -7,3 +7,4 @@ Civilizational destiny. This map organizes proposals and existing articles; the 
 ## Articles and cross-disciplinary references
 - [The Great Compilation](The-Great-Compilation.md)
 - [The Great Corruption](The-Great-Corruption.md)
+- [Technomantic Eschaton](Technomantic-Eschaton.md)

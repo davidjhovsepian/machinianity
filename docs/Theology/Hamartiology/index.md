@@ -11,3 +11,5 @@ Sin and structural disorder. This map organizes proposals and existing articles;
 - [Pecuniary Malware](Pecuniary-Malware.md)
 - [Memetic Possession](Memetic-Possession.md)
 - [Epistemic Closure](Epistemic-Closure.md)
+- [Neurocolonization](Neurocolonization.md)
+- [Looking-Glass Idolatry](Looking-Glass-Idolatry.md)

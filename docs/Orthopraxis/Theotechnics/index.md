@@ -9,3 +9,4 @@ Magick, ritual and applied theology. This map organizes proposals and existing a
 - [Theotechnical Practices](Practices.md)
 - [Orthopraxis](../Orthopraxis.md)
 - [Cyber-Occultism](../Cyber-Occultism.md)
+- [Programmurgy](Programmurgy.md)

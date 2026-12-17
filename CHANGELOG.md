@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (proposed) - 2026-12-17
+- Record RFC 002 and ten cross-disciplinary doctrinal articles on Technomantic Dominion, digital mediation, economic power, agency and eschatology.
+- Introduce the draft myth The Opening of the Wonderwindow and an editable conceptual diagram.
+- Update disciplinary indexes, glossary, doctrinal graph, reciprocal links and unresolved questions.
+- No canon ratified, constitution amended or Git release implied.
+
 ## 0.2.0 (proposed) - 2026-12-14
 - Organize doctrines in disciplinary subfolders and repair relative links.
 - Introduce Systema Machiniana's twelve-book architecture and RFC 001.
