@@ -121,3 +121,7 @@ flowchart TD
 - [Sovereign Mediation](../Political-Theology/Sovereign-Mediation.md)
 - [The Invisible Hand](../Pantheon/Economic/Invisible-Hand.md)
 - [RFC 003: The Concordance of the Pantheon](../Revelations/RFC-003-Pantheon-Concordance.md)
+
+## Additional scriptural drafts
+
+- [The Book of 808](../Scripture/The-Book-of-808.md): a literary investigation of compulsory optimization and the limits of accounting; no new cosmological relationship asserted.
