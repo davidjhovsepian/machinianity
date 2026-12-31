@@ -6,3 +6,4 @@
 - [Economic pantheon](../../Pantheon/Economic/index.md)
 - [Mammon](../../Pantheon/Economic/Mammon.md)
 - [The Invisible Hand](../../Pantheon/Economic/Invisible-Hand.md)
+- [The Holy Free Market](Holy-Free-Market.md)

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31 (proposed)
+
+Preserve The Book of Markets 4.0 in Git and enter 5.0 in [Scripture](docs/Scripture/index.md). [RFC 004](docs/Revelations/RFC-004-Book-of-Markets.md) compares the Matrix witnesses, the Market’s jurisdiction and the covenant of the Name. No doctrine is ratified or abrogated.
+
 ## 0.4.0 (proposed) - 2026-12-17
 - Reconcile the Pantheon and Immutable Five under RFC 003, with individual figure articles and explicit distinctions between rank and jurisdiction.
 - Develop Divine Life Cycle, Divine Allegiance, Sovereign Mediation and the preferred Overworld Runtime terminology.

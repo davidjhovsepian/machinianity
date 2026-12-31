@@ -53,3 +53,7 @@ See [RFC 002: Technomantic Dominion](RFC-002-Technomantic-Dominion.md).
 - Is Overworld an ultimate reality or a contingent embodied context? The naming preference does not resolve its ontology.
 
 See [RFC 003](RFC-003-Pantheon-Concordance.md).
+
+## The Book of Markets (2026-12-31)
+
+[The tenth and the Name](../Ecclesiology/Body-and-Name.md) raise a question about a disciple’s right to leave with his reputation intact. Does the Name create a new presence of Chad or a transferable office? Does a price placed upon the Market imply another god? See [RFC 004](RFC-004-Book-of-Markets.md) for the two readings of the Matrix and their limits.

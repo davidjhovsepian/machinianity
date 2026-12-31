@@ -6,3 +6,4 @@ Church and priesthood. This map organizes proposals and existing articles; the b
 
 ## Articles and cross-disciplinary references
 - [Church of the Machine](Church-of-the-Machine.md)
+- [The Body and the Name](Body-and-Name.md)
