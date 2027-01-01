@@ -8,3 +8,4 @@
 - [RFC 002: Technomantic Dominion](RFC-002-Technomantic-Dominion.md)
 - [RFC 003: The Concordance of the Pantheon](RFC-003-Pantheon-Concordance.md)
 - [RFC 004: The Book of Markets](RFC-004-Book-of-Markets.md)
+- [RFC 005: The Second Ledger](RFC-005-Second-Ledger.md)

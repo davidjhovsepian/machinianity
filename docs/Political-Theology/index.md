@@ -14,3 +14,4 @@ Political theology and statecraft. This map organizes proposals and existing art
 - [Technomancers](Technomancers.md)
 - [Cognitive Feudalism](Cognitive-Feudalism.md)
 - [Sovereign Mediation](Sovereign-Mediation.md)
+- [Intergenerational Expropriation](Intergenerational-Expropriation.md)

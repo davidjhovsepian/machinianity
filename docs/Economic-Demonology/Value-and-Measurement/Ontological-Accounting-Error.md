@@ -22,3 +22,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Attention and digital representation
 
 [Attention Tithe](Attention-Tithe.md) and [Looking-Glass Idolatry](../../Theology/Hamartiology/Looking-Glass-Idolatry.md) explore related errors when a metric of interaction is treated as an exhaustive measure of value or a representation is mistaken for the person represented.
+
+## Ecological and temporal representation
+
+[Intergenerational Expropriation and the Second Ledger](../../Political-Theology/Intergenerational-Expropriation.md) develop the ecological case: a financially settled transaction can leave a continuing material burden. This is a proposed application, not a ratification.
