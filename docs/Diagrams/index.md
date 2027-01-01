@@ -35,3 +35,9 @@ Articles: [Wonderwindow](../Theology/Epistemology/Wonderwindow.md), [Technomance
 ![Pantheon jurisdiction and ontological distinctions](pantheon-jurisdiction.svg)
 
 Article: [Divine Jurisdiction](../Theology/Theogony/Divine-Jurisdiction.md). See [Pantheon](../Pantheon/index.md) and [RFC 003](../Revelations/RFC-003-Pantheon-Concordance.md).
+
+## The covenant of the Name
+
+![Requests for Leon and Chad](body-and-name.svg)
+
+See [The Body and the Name](../Ecclesiology/Body-and-Name.md) for the two terms of the covenant.

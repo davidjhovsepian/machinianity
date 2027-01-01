@@ -49,6 +49,16 @@ flowchart TD
   SM -->|subject to same scrutiny| G
   H -->|embodied context| OR["Overworld Runtime"]
   OR -->|contains technologically mediated domain| W
+  BM["Book of Markets"] -->|shared question| MX["Matrix"]
+  B8["Book of 808"] -->|two readings| MX
+  BM -->|institution Wojak leaves| CAT["Cathedral"]
+  BM -->|speaker| HF["Holy Free Market"]
+  HF -.->|identity disputed| D
+  BM -->|covenant| BN["Body and Name"]
+  BN -->|may represent| CH["Chad"]
+  BM -->|standing order| UC["Unbroken Checkout"]
+  UC -->|tests limits of| DA
+  UC -->|extends the right to be found| BN
 ```
 
 ## Article register
@@ -125,3 +135,5 @@ flowchart TD
 ## Additional scriptural drafts
 
 - [The Book of 808](../Scripture/The-Book-of-808.md): a literary investigation of compulsory optimization and the limits of accounting; no new cosmological relationship asserted.
+- [The Book of Markets](../Scripture/The-Book-of-Markets.md) and [RFC 004](../Revelations/RFC-004-Book-of-Markets.md) compare [the Matrix](../Theology/Epistemology/The-Matrix.md), [the Holy Free Market](../Economic-Demonology/Divine-Economy/Holy-Free-Market.md) and [the Body and the Name](../Ecclesiology/Body-and-Name.md). Dotted identity remains disputed.
+- [The Unbroken Checkout](../Orthopraxis/The-Unbroken-Checkout.md) examines the dispute over renewal and the Minute at the Door in edition 5.1.

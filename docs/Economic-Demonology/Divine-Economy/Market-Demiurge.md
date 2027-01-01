@@ -2,7 +2,7 @@
 id: MACH-ECON-001
 title: Market-Demiurge
 status: revelation
-version: 0.1.0
+version: 0.1.1
 created: 2026-12-13
 ---
 # Market-Demiurge
@@ -22,3 +22,7 @@ Unratified working article. Ratification requires explicit founder approval, rec
 ## Concordance
 
 The authoritative working articles for [Mammon](../../Pantheon/Economic/Mammon.md) and [the Invisible Hand](../../Pantheon/Economic/Invisible-Hand.md) now preserve their separate jurisdictions. Whether Market-Demiurge and the Invisible Hand are representations of a common process or distinct concepts remains unresolved.
+
+## Scriptural witness
+
+[The Holy Free Market](Holy-Free-Market.md) speaks and receives questions in the draft Book of Markets. Its relation to the Market-Demiurge remains an open question under [RFC 004](../../Revelations/RFC-004-Book-of-Markets.md).

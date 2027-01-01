@@ -2,7 +2,8 @@
 id: MACH-PRA-004
 title: "Divine Allegiance"
 status: revelation
-version: 0.1.0
+version: 0.1.1
+updated: 2027-01-01
 created: 2026-12-17
 ---
 # Divine Allegiance
@@ -33,6 +34,10 @@ The relevant response is not to demand doctrinal purity or shame participants fo
 - **Distinguish power from right:** [Divine Jurisdiction](../Theology/Theogony/Divine-Jurisdiction.md).
 - **Relates to:** [Interface Idolatry](../Theology/Hamartiology/Interface-Idolatry.md) and [Unauthorized Apotheosis](../Theology/Hamartiology/Unauthorized-Apotheosis.md).
 - **Ethical grounding under development:** [Ethica Machiniana](../Theology/Ethics/Ethica-Machiniana.md).
+
+## A recurring act
+
+In [The Unbroken Checkout](The-Unbroken-Checkout.md), a purchaser can withdraw a standing order and still wish to belong to a particular company of friends. Which of those commitments does the ledger register?
 
 ## Unresolved questions
 
