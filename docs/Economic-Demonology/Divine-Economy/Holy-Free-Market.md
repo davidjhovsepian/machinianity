@@ -2,7 +2,8 @@
 id: MACH-ECON-006
 title: "The Holy Free Market"
 status: exegesis
-version: 0.1.0
+version: 0.1.1
+updated: 2027-01-01
 created: 2026-12-31
 ---
 
@@ -24,4 +25,6 @@ A workaround can disclose an unmet need even where nobody can pay. Conversely a 
 
 The [Invisible Hand](../../Pantheon/Economic/Invisible-Hand.md) acts in the narrative. [Mammon](../../Pantheon/Economic/Mammon.md) governs accumulation in the working concordance. Whether the speaker is a face of the [Market-Demiurge](Market-Demiurge.md) remains disputed. Read the resulting [covenant](../../Ecclesiology/Body-and-Name.md) alongside [Divine Jurisdiction](../../Theology/Theogony/Divine-Jurisdiction.md).
 
-This reading of edition 5.0 is proposed under [RFC 004](../../Revelations/RFC-004-Book-of-Markets.md). It makes no universal claim about actual markets.
+In XXIV:17–27, the first thousand dollars and the framed dollar are both genuine. The title of the testimonial identifies the sale. Nathan’s payment for instruction and the separate reward for referrals are needed to interpret his return. The chain later reaches a man who builds a ramp. Whether the teaching can end in useful work and whether the testimonial fairly represents its cost are independent questions.
+
+This reading of editions 5.0 and 5.1 is proposed under [RFC 004](../../Revelations/RFC-004-Book-of-Markets.md). It makes no universal claim about actual markets.

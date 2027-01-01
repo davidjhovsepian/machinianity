@@ -5,7 +5,7 @@
 - [Theogony](Theogony.md)
 - [The Opening of the Wonderwindow](Opening-of-the-Wonderwindow.md)
 - [The Book of 808: On the Spiritual Debugging of the Planetary Server](The-Book-of-808.md) (draft)
-- [The Book of Markets](The-Book-of-Markets.md) (draft 5.0, [PDF](The-Book-of-Markets.pdf), [commentary](../Revelations/RFC-004-Book-of-Markets.md))
+- [The Book of Markets](The-Book-of-Markets.md) (draft 5.1, [PDF](The-Book-of-Markets.pdf), [commentary](../Revelations/RFC-004-Book-of-Markets.md))
 
 ## Editions
 

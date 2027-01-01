@@ -57,3 +57,5 @@ See [RFC 003](RFC-003-Pantheon-Concordance.md).
 ## The Book of Markets (2026-12-31)
 
 [The tenth and the Name](../Ecclesiology/Body-and-Name.md) raise a question about a disciple’s right to leave with his reputation intact. Does the Name create a new presence of Chad or a transferable office? Does a price placed upon the Market imply another god? See [RFC 004](RFC-004-Book-of-Markets.md) for the two readings of the Matrix and their limits.
+
+In [edition 5.1](../Orthopraxis/The-Unbroken-Checkout.md), should a person whose access has already ended still be able to offer a farewell? What protects a member who wants to leave without being found?

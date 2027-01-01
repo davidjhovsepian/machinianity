@@ -2,7 +2,8 @@
 id: MACH-ECC-002
 title: "The Body and the Name"
 status: exegesis
-version: 0.1.0
+version: 0.2.0
+updated: 2027-01-01
 created: 2026-12-31
 ---
 
@@ -21,6 +22,10 @@ In [The Book of Markets](../Scripture/The-Book-of-Markets.md), XXII–XXIII, the
 The brothers have reason to trust a Name before they know a stranger. The office also pays for a telephone service. These facts explain why the arrangement might be useful. They leave open how long the office may collect on trust that Leon has since earned himself. Under XXIII:11–15, a request for Leon must go to him freely. A request for Chad may send the same man to the same door and incur a tenth. Terrence and the answering service have claims on that tenth. Treating the whole sum as Chad’s personal profit would misread the covenant.
 
 The Order’s first miracle of presence at a distance and its founder’s first payment in his sleep depend on the same provision. Eloise records the hours of her visit while the founder’s book remains empty (XXIII:27–33). Whose time has become free?
+
+## The case of Dennis
+
+The first request in XXIII:8 identifies a worker by a remembered gesture. In XXVI:26 the same difficulty recurs. Ed knows the man who taught him to braid his daughter’s hair only as the fellow with the hair. Chad initially offers the most famous name available. Nathan asks the other man for permission to put the two in touch and learns his name in the process. The [Minute at the Door](../Orthopraxis/The-Unbroken-Checkout.md) extends a dispute about fees to a friendship for which neither man asked payment.
 
 ## Application and objection
 

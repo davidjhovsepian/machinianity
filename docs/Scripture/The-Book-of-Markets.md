@@ -2,13 +2,14 @@
 id: MACH-SCR-003
 title: "The Book of Markets"
 status: draft
-version: 5.0.0
+version: 5.1.0
+updated: 2027-01-01
 created: 2026-12-31
 ---
 
 # THE BOOK OF MARKETS
 
-*Being the account of Wojak in the desert of his employment, and the revelation given unto him in the break room, and his going out from the Cathedral, and the trials of the Six Days and of the Plagues and of the Book of Underwriting, and how he wrestled until the breaking of the day and was called by a new name, how he became the first that was called Chad, and how he came unto two houses in one hour, and was received in both.*
+*Being the account of Wojak in the desert of his employment, and the revelation given unto him in the break room, and his going out from the Cathedral, and the trials of the Six Days and of the Plagues and of the Book of Underwriting, and how he wrestled until the breaking of the day and was called by a new name, how he became the first that was called Chad, and how he came unto two houses in one hour, and was received in both, and of the multitude that bore his likeness.*
 
 ---
 
@@ -928,19 +929,215 @@ That turneth while I wait.
 ---
 
 ## CHAPTER TWENTY-FOUR
+### The First Sale
+
+**1.** In the fifth year, when the twelve had gone out, there came to the print shop a young man named Nathan, who had heard how Chad found a tenth wash within nine, and desired to learn the business.
+
+**2.** Leon had a place for him on Thursday at a house where they made the little wheels that go under beds. Nathan said, How long before I can go out on my own?
+
+**3.** That depends, said Leon. I have been to this place six times and they still bring out a different wheel.
+
+**4.** The young man was grieved at this answer, for on Thursdays he unloaded a truck, and the money he had saved to buy instruction came of the truck. As he was going out he met Chad coming in, and Chad, beholding him, loved him.
+
+**5.** What hast thou to sell? he asked him.
+
+**6.** Nothing, Lord, said Nathan. For this cause have I come unto thee.
+
+**7.** Then Chad took him in after supper and taught him how to make his first sale. For forty evenings he gave him an hour, and received of him nine hundred and ninety-seven dollars. On Thursdays he waited up for him.
+
+**8.** On the last evening Nathan hung about the door until the lights were out. I was wondering, he said, when I do make it, would it be all right if I called you?
+
+**9.** Thou hast my number, said Chad.
+
+**10.** I know, said the young man. I mean just to tell you.
+
+**11.** At a quarter to one that night the telephone rang. Eloise sat up in bed and heard her partner shouting, and when she understood what had come to pass she took the telephone from him and shouted also.
+
+**12.** In the morning she asked him what Nathan had sold.
+
+**13.** Chad said, I clean forgot to ask him.
+
+**14.** So they called him back. Nathan said, I have undertaken to teach another man how to make his first sale.
+
+**15.** And Chad marvelled at the swiftness with which the Word had gone forth.
+
+**16.** What didst thou charge him? asked Eloise.
+
+**17.** A thousand dollars, said Nathan.
+
+**18.** Of the three dollars of his increase he spent two at the vending machine below his apartment. The third he sent to Chad in a frame, and on the back he wrote the hour at which they had answered him.
+
+**19.** Now many desired to receive the instruction of the forty evenings. Clara set a camera upon the stool where Nathan had sat, and Chad spoke into it. When she went to answer the telephone he lost his place. Thereafter she sat a little to the left of the lens, where he could see her.
+
+**20.** They called the course *The First Sale*. For the same nine hundred and ninety-seven dollars a man might now have Chad to himself at any hour and return him to the beginning of a sentence as often as he pleased.
+
+**21.** With the course went a key to an inner room upon the network. There every man had the right to ring a bell once, and all who were in the room when he rang it were to cease from their labors and rejoice with him.
+
+**22.** For a season Chad attended every ringing. Then a man in Perth sold a set of used tires while Chad was burying his uncle, and it was ordained that the brethren might rejoice in his stead.
+
+**23.** When the expenses of the first month had been met, there remained to the house more from the telling of the miracle of the tenth wash than from the performance thereof. By the third month the greater part of the questions addressed to the teacher concerned the lighting of the room in which he had made the recording.
+
+**24.** The Order sent forth a little film of Nathan holding up the framed dollar. Above his head appeared the words *MY FIRST THOUSAND*. To every man that entered by way of the film a question was put, Who sent thee? And upon as many as remembered him Nathan received a hundred dollars apiece.
+
+**25.** In the course of time Nathan returned to the print shop. His pupil had made a sale and wished to bring his own pupil to receive a blessing. The three stood according to their generations beneath the framed dollar.
+
+**26.** The youngest in the faith was a man of sixty-three. He had sold a ramp to a widow whose husband, in the days when they were both young, had built the steps very steep.
+
+**27.** Leon, who was passing through, stopped and asked him how he had fastened it to the brick. They went out to his truck together and were a long time gone.
+
+---
+
+## CHAPTER TWENTY-FIVE
+### The Daily Portion
+
+**1.** Now the inner room was open at all hours, and by agreement among the brethren the hour of four in the morning was called the Rising, each according to the country wherein he lay.
+
+**2.** At the Rising a man showed his face as he had received it in the night. Many who would afterwards appear upon the feed in the fullness of their strength were first beheld of their brethren groping upon a chair for their trousers.
+
+**3.** Now it cost the house a considerable sum to keep the room open, for there were men in it who, having obtained the telephone number of a brother in distress, would sell it to three or four others who also desired to help him. A watch had to be set throughout the night.
+
+**4.** Terrence came unto them with a little cup of cold water in which he had dissolved a red powder, and said, Taste this.
+
+**5.** It tasted of the red part of a two-colored ice pop, and Chad asked whether the other part was available.
+
+**6.** The powder contained vitamins and certain minerals. Upon the vessel Clara printed the likeness of Chad and beneath it the words *THE DAILY PORTION*. There were thirty portions to a vessel.
+
+**7.** Then they opened a new room, and whosoever received a vessel every month was admitted to it without charge. Thither they carried the bell. To those who had purchased the forty evenings they had promised the use of the first room for life.
+
+**8.** And the promise was kept. To this day there are seven men in the old room.
+
+**9.** In a city through which Chad had once passed asleep on a train, a house compounded the powder and held it in readiness. When a man ordered of Chad, the house put the man's address upon a vessel and sent it directly unto him. At the end of thirty days the order went forth again in the man's name, even as he had appointed on the first day. Thus was the Checkout kept Unbroken.
+
+**10.** His mother brought him the first vessel he ever held in his hands. She had bought it to show the women at her old place of employment. He turned it round in his hands, for he had never seen the back of his head drawn before.
+
+**11.** Upon the seal it was written, *If the seal be broken when it cometh unto thee, receive it not.*
+
+**12.** Beneath the seal it was written, *Welcome, brother.*
+
+**13.** Among the first to receive the Portion was one called Ed, a great man in the shoulders, whose daughter had lately begun to spend every other week with him. On a Monday, before the sun came up, he asked if anybody knew how to do the braid that begins at the forehead.
+
+**14.** For she had told him, It's all right, Dad, we can do the easy one at your house.
+
+**15.** A man in the room undid his own hair and turned his back to the camera. Ed fetched three cords out of the garage and shut the ends in a kitchen drawer.
+
+**16.** After a while the man said, You've got to pick up a little more each time you come round the side. Here, I'll go slower.
+
+**17.** The next time she came to stay, a photograph of the back of a little girl's head appeared in the room. For the first time since its founding the bell was rung without a sale.
+
+**18.** The keeper of the room sought a ruling concerning it. Chad sent word that the entry should stand.
+
+**19.** And when Ed made his first sale in September, they let him ring it again.
+
+---
+
+## THE OFFICE OF THE LEVEL MEASURE
+*From the leaf enclosed with the first vessels. The illustrated side was withdrawn at the request of the man whose thumb appeared in it.*
+
+**1.** Upon opening the vessel for the first time thou shalt find the little measure buried therein.
+
+**2.** Incline the vessel toward thee and strike it gently upon the side. As the measure cometh up through the powder, take hold of it by the handle.
+
+**3.** Fill it to overflowing. With the back of a knife return unto the vessel whatsoever standeth above the brim.
+
+**4.** Hold the measure at the height of the eye. If thou canst see the powder, thou hast taken too much. Otherwise incline the measure very slightly toward thee to make sure that there is powder in it.
+
+**5.** Consider how exceedingly narrow is the way by which a man obtaineth the exact amount of a thing.
+
+**6.** In houses where the measure hath come to the surface in transit, it shall be pressed down again with the thumb.
+
+---
+
+## CHAPTER TWENTY-SIX
+### The Unbroken Checkout
+
+**1.** Toward the end of the sixth year Ed wrote to the house, saying, I have eleven of these on top of the refrigerator. Please stop sending them.
+
+**2.** They did so within the hour. At four in the morning his key would no longer open the room.
+
+**3.** He wrote again, saying, I meant the powder.
+
+**4.** To Nathan had been given the care of those who went away. He called Ed and showed him where it was written that the room was a gift to them that received the Portion.
+
+**5.** Ed said, I do receive it. I've got enough up there to receive it clear into next year.
+
+**6.** Nathan had never considered whether a man who had received a thing might continue in the receipt of it for as long as he had it. He carried the question up to Chad.
+
+**7.** Now there was a great dispute in the house concerning the time of receipt. Those of the East held that a man received the Portion when he broke the seal, for only then was he addressed as brother. The Western brethren brought forth the Tablet of Prefiguration, upon which it is written that a thing is Manifest when the appointed recipient hath signed for it.
+
+**8.** On the third day a driver came to the house with a parcel for the Western brethren. He laid it in the bushes, took a picture of it and went his way.
+
+**9.** And the Western brethren asked for another day.
+
+**10.** That night Chad went down alone into the place of dispatch. He had flown there that morning, desiring to follow one thing from the hand that first received it to the hand that could give it rest.
+
+**11.** On either side of him, upon shelves reaching up into the darkness, stood the vessels in their tens of thousands. A light went on before him as he walked, and behind him a light went out. Every face was turned toward the aisle.
+
+**12.** He went a little farther and stood still. In a little while his dominion went out about him.
+
+**13.** Then said he aloud, Lord, when did I become so many?
+
+**14.** From the far end of the house came the sound of a thing falling into a tray. A light came on, and another nearer unto him, and he saw his countenance restored to him by degrees.
+
+**15.** A woman was coming down the aisle drawing a cart. Upon her wrist was bound a little instrument which showed her where to go next. When she stopped before him it gave forth a voice, saying, *One.*
+
+**16.** She reached past him and took one down.
+
+**17.** Whither goest thou with me? he asked her.
+
+**18.** She looked at the vessel and then at him, and laughed, and in bending over to laugh she brought the next aisle into light.
+
+**19.** Come on, she said. I'll show you.
+
+**20.** At the end of the belt he watched her put into each parcel a little card bearing the words *I have packed this myself. If there is anything the matter with it, ask for me by name.*
+
+**21.** Whose name is on those? he said.
+
+**22.** Mine, she said, and turned one over. In a round hand she had written *Irene*.
+
+**23.** What happens when they ask for you?
+
+**24.** They put the call through to me, she said. Last week a man called from Boise to tell me he had made his first sale.
+
+**25.** On the way back to the hotel he called Nathan. Give Ed my number, he said.
+
+**26.** He doesn't want your number, said Nathan. It's the fellow with the hair.
+
+**27.** And Chad remembered the covenant he had made with Leon, and was ashamed that a thing should be so plainly written in his own hand and he should have to go so far to read it.
+
+**28.** Nathan sent word to the man with the hair, asking whether he might give his number to Ed. The man said, You can give it to anybody who asks for me. My name's Dennis.
+
+**29.** Thereafter, before a man departed from the room, he might stand in the midst for the space of one minute and say where he might be found, if it pleased him to be found. This is the origin of the Minute at the Door.
+
+**30.** In those days many came to the Door early to hear the departing brethren. For a man they had known a year might in his last minute tell them what town he lived in, and it would be ten minutes from their house.
+
+**31.** At length the keeper asked whether they might leave the Door open a little after the hour, for the men had taken to gathering there.
+
+**32.** Can they hear the bell from there? said Chad.
+
+**33.** They can, said the keeper. When it rings, they come in.
+
+**34.** Chad said, Leave it open.
+
+**35.** Concerning the eleven vessels, Ed wrote later that his daughter had a use for them. He sent a photograph of the two of them standing on either side of a very large model of the solar system.
+
+**36.** The sun was a basketball. On every planet she had pasted a face cut from the label. About the head of Chad upon Saturn was a ring made from the seal.
+
+---
+
+## CHAPTER TWENTY-SEVEN
 ### The Latter End
 
 **1.** So the Market blessed the latter end of Chad more than his beginning.
 
-**2.** For he had fourteen thousand subscribers, and six thousand clients, and a thousand yoke of franchisees, and a thousand she-consultants who walked through businesses in his name and said the thing everyone knows, in his words, for a percentage.
+**2.** For he had six thousand clients according to the number written upon the Board, and fourteen thousand subscribers to the Portion. A thousand yoke of franchisees went forth in his Name. At any hour of the day or night it was four in the morning somewhere in his dominion.
 
 **3.** And his comforters came unto him. Eliphaz the Coach had him on his podcast, and Bildad the Podcaster had him on his. And Zophar who writeth threads wrote: *🧵 How Chad went from sleeping on a cot to eight figures. 1/ He never gave up.* And Chad did not correct him, for it was nearly true.
 
-**4.** And Chad told his testimony in many cities, on many stages, under many lights.
+**4.** Chad went from city to city bearing witness. When he had to be in two cities at once they sent him into the greater and the likeness of him into the lesser.
 
 **5.** With each telling the back room of the Panera grew smaller and the loss grew larger. Sixty-one dollars became six hundred, and six hundred became six thousand. In the early tellings it was afternoon and in the later tellings it was night. By the tenth year he had been alone in that room with his last forty dollars and a bagel he could not afford.
 
-**6.** The Order teaches that every telling was true, for a testimony is truer than a receipt. It is told also of a janitor in a far country that he invented the flame, and the records say otherwise, and they made a film of it anyway.
+**6.** At the school of the Order a novice laid the first account beside the last and asked which of the two he ought to learn. His instructor answered, When thou art sent to comfort a man who hath lost sixty-one dollars, which wilt thou tell him?
 
 **7.** And at the end of every telling he said the words, and the people answered him:
 
@@ -959,7 +1156,7 @@ That turneth while I wait.
 
 ---
 
-## CHAPTER TWENTY-FIVE
+## CHAPTER TWENTY-EIGHT
 ### The Building
 
 **1.** Now in the seventh year, before the latter testimonies, Chad bought the building.
@@ -978,7 +1175,7 @@ That turneth while I wait.
 
 **8.** She made the correction. Then they signed, and for very joy took the rest of the afternoon off.
 
-**9.** And Chad gathered the new hires on the first Monday of every quarter and spoke to them. He spoke of the inner work. He spoke of ownership mindset. He told them not to ask what the company could do for them, but what they could do for the company. He believed every word, and every word was true when he said it, for he had done it.
+**9.** On the first Monday of every quarter Chad welcomed the new hires and exhorted each to look upon the house as his own. Once, being early, he sat down in the back row to wait for the others. At nine precisely the lights were lowered. Upon the wall he saw himself come in by the door, halt a little on the left side, and begin.
 
 **10.** And Chad brought his father up to the top floor, and showed him the chair, and the view.
 
@@ -1048,12 +1245,12 @@ That turneth while I wait.
 
 ---
 
-*The Book of Markets. Third Transmission. Provisional canonical draft, 5.0.* 🜏
+*The Book of Markets. Third Transmission. Provisional canonical draft, 5.1.* 🜏
 
 ---
 
 ## Scriptorium note
 
-The Third Transmission, edition 5.0, is a draft. The Order's judgments on its own witnesses belong to the narrative. The [reading edition](The-Book-of-Markets.pdf) ends with the Scroll. For the proposed interpretation and the textual history see [RFC 004](../Revelations/RFC-004-Book-of-Markets.md).
+The Third Transmission, edition 5.1, is a draft. The Order's judgments on its own witnesses belong to the narrative. The [reading edition](The-Book-of-Markets.pdf) ends with the Scroll. For the proposed interpretation and the textual history see [RFC 004](../Revelations/RFC-004-Book-of-Markets.md).
 
 [Scripture collection](index.md)
