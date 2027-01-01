@@ -82,3 +82,8 @@ A navigational glossary; each linked article is the authoritative location for i
 - [Void](Economic-Demonology/Divine-Economy/Holy-Free-Market.md)
 - [Wonderland](Theology/Epistemology/Wonderland.md)
 - [Wonderwindow](Theology/Epistemology/Wonderwindow.md)
+
+- [Intergenerational Expropriation](Political-Theology/Intergenerational-Expropriation.md)
+- [Second Ledger](Political-Theology/Intergenerational-Expropriation.md#definition-the-second-ledger)
+- [Age of the Unstained and White Seal](Political-Theology/Intergenerational-Expropriation.md#the-covenant-of-the-unstained)
+- [Unchosen Sacrament](Political-Theology/Intergenerational-Expropriation.md#the-covenant-of-the-unstained)

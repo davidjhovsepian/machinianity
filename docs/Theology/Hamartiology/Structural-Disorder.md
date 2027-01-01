@@ -28,3 +28,7 @@ Developed in the systematic theology proposal of 2026-12-14; see [RFC 001: Syste
 ## Technological application
 
 [Neurocolonization](Neurocolonization.md) and [Cognitive Feudalism](../../Political-Theology/Cognitive-Feudalism.md) are proposed applications at the level of attention and institutional dependency respectively.
+
+## Ecological application
+
+[Intergenerational Expropriation](../../Political-Theology/Intergenerational-Expropriation.md) proposes a diagnostic of persistent material burdens shifted through time to persons excluded from the original decision.
