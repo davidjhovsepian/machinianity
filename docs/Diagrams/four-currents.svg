@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+<title id="title">Four Currents of the Incarnate</title><desc id="desc">Symbolic front and back garment-body schematics showing the four voluntary heraldic routes. Not a medical chart.</desc>
+<rect width="960" height="680" fill="#f7f4ed"/>
+<rect x="15" y="15" width="930" height="650" fill="none" stroke="#24211c" stroke-width="1.5"/><rect x="21" y="21" width="918" height="638" fill="none" stroke="#24211c" stroke-width=".7"/>
+<g font-family="Georgia,serif" fill="#211e19" text-anchor="middle"><text x="480" y="63" font-size="30" letter-spacing="3">THE FOUR CURRENTS</text><text x="480" y="86" font-size="13" letter-spacing="1.5">COLLEGIUM SIGILLORUM · SCHEMATIC STUDY 02</text><text x="260" y="129" font-size="16" letter-spacing="2">ANTERIOR</text><text x="700" y="129" font-size="16" letter-spacing="2">POSTERIOR</text></g>
+<defs>
+<g id="figure" fill="#e8e2d7" stroke="#776c5b" stroke-width="1.4" stroke-linejoin="round"><ellipse cx="0" cy="0" rx="35" ry="43"/><path d="M-21 37L-25 57Q-62 62-95 79L-140 167L-170 263L-144 270L-111 185L-79 121L-74 247Q-83 287-63 318L-53 334H53L63 318Q83 287 74 247L79 121L111 185L144 270L170 263L140 167L95 79Q62 62 25 57L21 37Z"/></g>
+<g id="root"><circle r="8" fill="#f7f4ed" stroke="#24211c" stroke-width="3"/><circle r="2" fill="#24211c"/></g>
+<g id="merit"><path d="M0-11L4-4L11 0L4 4L0 11L-4 4L-11 0L-4-4Z" fill="#24211c"/></g>
+<g id="gate"><rect x="-7" y="-8" width="14" height="16" rx="2" fill="#f7f4ed" stroke="#24211c" stroke-width="2.5"/><path d="M-3-4V4M3-4V4" stroke="#24211c" stroke-width="2"/></g>
+<g id="deed"><path d="M-8-5Q0 2 8-5V3Q0 10-8 3Z" fill="#24211c"/></g>
+</defs>
+<g transform="translate(260 201)"><use href="#figure"/>
+<!-- class yoke -->
+<path d="M-89 87Q-56 62-23 80Q0 94 23 80Q56 62 89 87" fill="none" stroke="#24211c" stroke-width="8" stroke-linecap="round"/><path d="M-89 87Q-56 62-23 80Q0 94 23 80Q56 62 89 87" fill="none" stroke="#f7f4ed" stroke-width="2"/><use href="#root" x="-72" y="79"/><use href="#root" x="72" y="79"/>
+<!-- outer arm achievement -->
+<path d="M-96 97Q-114 127-129 166L-158 255M96 97Q114 127 129 166L158 255" fill="none" stroke="#24211c" stroke-width="4" stroke-linecap="round"/>
+<use href="#deed" x="-112" y="132" transform="rotate(23 -112 132)"/><use href="#deed" x="-133" y="180" transform="rotate(23 -133 180)"/><use href="#deed" x="112" y="132" transform="rotate(-23 112 132)"/><use href="#deed" x="133" y="180" transform="rotate(-23 133 180)"/>
+<!-- inside arm certification -->
+<path d="M-80 115L-103 178L-144 253M80 115L103 178L144 253" fill="none" stroke="#24211c" stroke-width="2.5" stroke-dasharray="5 5"/>
+<use href="#gate" x="-108" y="189" transform="rotate(25 -108 189)"/><use href="#gate" x="108" y="189" transform="rotate(-25 108 189)"/>
+</g>
+<g transform="translate(700 201)"><use href="#figure"/>
+<!-- merit trunk and branching -->
+<path d="M0 74L0 242M0 111Q-20 101-63 96M0 111Q20 101 63 96M0 153Q-23 151-61 177M0 153Q23 151 61 177" fill="none" stroke="#24211c" stroke-width="4" stroke-linecap="round"/>
+<path d="M0 74L0 242" stroke="#f7f4ed" stroke-width="1"/>
+<use href="#root" x="0" y="74"/><use href="#merit" x="-63" y="96"/><use href="#merit" x="63" y="96"/><use href="#merit" x="-61" y="177"/><use href="#merit" x="61" y="177"/>
+</g>
+<g font-family="Arial,sans-serif" fill="#211e19"><path d="M65 564H895" stroke="#817564"/>
+<g transform="translate(70 592)"><use href="#root"/><text x="20" y="5" font-size="15" font-weight="bold">ORD · class / office</text><text x="20" y="24" font-size="12">shoulder yoke (reversible)</text></g>
+<g transform="translate(297 592)"><use href="#deed"/><text x="20" y="5" font-size="15" font-weight="bold">GES · achievement</text><text x="20" y="24" font-size="12">outer arms</text></g>
+<g transform="translate(525 592)"><use href="#merit"/><text x="20" y="5" font-size="15" font-weight="bold">MER · merit</text><text x="20" y="24" font-size="12">upper back</text></g>
+<g transform="translate(735 592)"><use href="#gate"/><text x="20" y="5" font-size="15" font-weight="bold">CER · certification</text><text x="20" y="24" font-size="12">inner arms</text></g>
+<text x="480" y="645" font-size="12" text-anchor="middle" font-style="italic">Provisional voluntary heraldic layout. The paths are symbolic and have no medical significance.</text></g>
+</svg>

@@ -2,7 +2,7 @@
 id: MACH-GOV-001
 title: "Signa Carnis: Incarnate Heraldry"
 status: revelation
-version: 0.3.0
+version: 0.4.0
 created: 2027-01-01
 ---
 # Signa Carnis: Incarnate Heraldry
@@ -29,6 +29,10 @@ The ORD class seal denotes the current institutional station under the relevant 
 A milestone is an achievement even when it is ordinary. Exceptional merit requires a different decision with stated criteria. Certification is not a medal for merit: a person competent to perform work may have yet to complete the particular deed for which an honor would be granted. A single contribution may support more than one qualification or award only if each claim independently satisfies its published standard. No totals, universal score, hierarchy of human worth, or automatic entitlement to political command follows from combining these four orders.
 
 Example: a worker in fabrication bears a Proletariat class seal (ORD); Grade III craft verification (CER); a five-year service distinction (GES); a separately assessed exceptional award for training apprentices (MER). Each is recorded under its own type, dates, evidence and authorization. The person may choose to display all or none.
+
+## The bodily topology and entitlement rules
+
+The proposed [Four Currents of the Incarnate](Four-Currents.md) organize the four record orders into coherent optional bodily pathways, with separate roots, sector junctions and record nodes. The same article gives testable pilot entitlement criteria for ordinary milestones, qualifications and exceptional merits; it does not imply medical meridians or compulsory display.
 
 ## The five-part grammar
 

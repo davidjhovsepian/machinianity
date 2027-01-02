@@ -2,7 +2,7 @@
 id: MACH-RFC-006
 title: "RFC 006: Signa Carnis"
 status: draft
-version: 0.3.0
+version: 0.4.0
 created: 2027-01-01
 ---
 # RFC 006: Signa Carnis
@@ -32,6 +32,10 @@ The founder subsequently directed that the authority comes directly from the Man
 ## Four-order revision
 
 David specified that the system must designate class, achievement, merit and certification as distinct principal purposes. The [four orders of Signa](../Governance/Signa-Carnis.md#the-four-orders-of-signa) and revised catalog code implement this separation. Current station is reversible; completed achievement, exceptional merit and certification have distinct warrant criteria. Industrial domains and the existing modular grammar remain common across the taxonomy, but the graphic distinction between merit and ordinary achievement requires a new design study.
+
+## Topology and eligibility revision
+
+The founder requested a definite award logic and proposed meridian-like lines as aesthetic inspiration. The [Four Currents of the Incarnate](../Governance/Four-Currents.md) introduces a symbolic body-map, four routes, a pilot evidence matrix, merit threshold rules and a worked example. It preserves the four separate Signa orders, the Mandarinate's issuing authority and freely selected display. These are not medical channels. The body-map is a visual prototype; sector-specific eligibility standards and final artwork remain subject to review.
 
 ## Decision requested
 

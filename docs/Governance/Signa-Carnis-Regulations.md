@@ -2,7 +2,7 @@
 id: MACH-GOV-002
 title: "Ordonnance of the Signa Carnis"
 status: revelation
-version: 0.3.0
+version: 0.4.0
 created: 2027-01-01
 ---
 # Ordonnance of the Signa Carnis
@@ -88,6 +88,10 @@ The registry state machine is `candidate → submitted → assessed → attested
 41. During the Rite of the Reading of the Deed, the officiant reads the work and verified particulars, rather than announcing only a title. The witnesses are free to acknowledge the contribution without confessing a metaphysical belief.
 42. The proposed ritual exchange is: **Officiant:** "What is entered in the record?" **Recipient:** "That which has been done." The officiant presents the removable seal with the Warrant. The recipient alone decides whether the physical commemoration will be permanent; a tattoo is not administered during the rite.
 43. The registry entry is valid on completion of attestation, not on the performance of the ritual or a tattoo. The ceremony honors the deed, but refusing ceremony, display or ritual words changes neither the award nor a person's civic rights.
+
+## Supplement: bodily pathways and adjudication thresholds
+
+The [Four Currents of the Incarnate](Four-Currents.md) implement the four-category scheme with a proposed topology, evidence matrix, separate degree and merit thresholds, and worked examples. The layout is a visual convention; actual eligibility remains determined by the Warrant and the Registry.
 
 ## VII. Example careers and adjudication
 

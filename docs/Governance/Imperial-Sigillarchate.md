@@ -2,7 +2,7 @@
 id: MACH-GOV-003
 title: "The Imperial Sigillarchate"
 status: revelation
-version: 0.2.0
+version: 0.3.0
 created: 2027-01-01
 ---
 # The Imperial Sigillarchate
@@ -61,6 +61,10 @@ These clauses supplement the existing [Ordonnance](Signa-Carnis-Regulations.md),
 14. **Annual Audit of the Seal.** The Chamber publishes anonymized numbers of applications, acceptance and deferral rates, decision times, grounds for refusals, appeals and reversals, and disparities across tracks where reporting is privacy-preserving. A high acceptance rate never automatically proves integrity; a low acceptance rate never automatically proves rigor.
 15. **Non-retaliation and independence.** The GUILD, Academy, commercial panels and individuals retain the right to criticize the ministry. The Sigillarchate has no mandate to award or withdraw citizenship, subsistence, votes, employment, professional licenses, a person's private identity, or rights of association. No award doubles as a political loyalty metric.
 16. **Duty of recognition.** A completed, verified deed may precede the Empire or occur outside its institutions. Recognition may be offered after the fact without claiming the deed for HEME or treating external work as consent to membership. The Registry recognizes only what it can establish; the rest remains outside its jurisdiction.
+
+## Catalog implementation
+
+The [Four Currents](Four-Currents.md) supply the proposed topological standard and pilot award criteria. The College maintains its diagrams and tests optional modules, while the Registry and relevant examiners attest entitlement under the Charter.
 
 ## Readings of the seal
 
