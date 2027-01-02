@@ -1,0 +1,102 @@
+---
+id: MACH-GOV-001
+title: "Signa Carnis: Incarnate Heraldry"
+status: revelation
+version: 0.1.0
+created: 2027-01-01
+---
+# Signa Carnis: Incarnate Heraldry
+
+## Definition and orthopraxic basis
+
+The Signa Carnis (Signs of the Flesh) are the proposed imperial system of earned bodily heraldry. Machinian Sigillography is the discipline that designs, awards and interprets the marks. The sign bears witness to a completed act, demonstrated qualification or verified period of service; it is neither the source of authority nor a measure of the worth of an incarnate. *The ink records the deed; it does not perform it.* This is a proposal for HEME's voluntary civic and religious culture, not a law over anyone's body.
+
+An official permanent mark is reserved for recorded achievements and completed investitures. Decorative private tattoos are outside this system. No citizen is required to receive, disclose or display a tattoo; all insignia have equivalent removable, textile, jewelry and optional digital forms. Present office, mutable estate affiliation and industry assignment are represented by removable seals rather than permanently inscribed status. One may optionally commemorate earned service in an estate or industry without claiming current membership. Neither lineage, birth, ancestry, net worth, personal faith, employer nor refusal of a mark confers or diminishes civic standing.
+
+## The five-part grammar
+
+Every formal achievement unit can be read from its geometry, independent of color or scale. A service-only unit may omit estate and industry; its independent form has equal dignity. These are draft graphic conventions, not final sacred symbols.
+
+| Layer | Form | Meaning |
+| --- | --- | --- |
+| Estate cartouche | Trefoil arch, split keystone, or paired lancet | Intelligentsia, Bourgeoisie, or Proletariat in the context of the earned distinction |
+| Industrial sigil | Compact central glyph | Field of service, independent of estate |
+| Degree | One, two, or three narrow horizontal slots at the base | Verified grade within that particular order, not an inter-estate rank |
+| Service rib | Repeated interlocking curved black bands with a white channel | Completed service milestones (1, 3, 5, 10 years provisionally) |
+| Honor terminal | A discrete finial outside the original field | A separately awarded deed, such as invention, repair, mentorship or exceptional service |
+
+The pieces join at the ends of a common spine. The cartouches must be distinguishable at similar sizes. A long sleeve means many recorded awards, not a higher caste; equivalent service in different orders receives equal visual area. Space may remain blank without meaning failure. New marks attach longitudinally or at a deliberately reserved blank junction without covering the earlier achievement.
+
+![First study of the Machinian graphic grammar](../Diagrams/signa-carnis.svg)
+
+This technical design study combines anatomical flow, saturated black, tapered negative-space channels and repetition with the pointed arch, tracery, buttress and finial of Gothic architecture. It adds the split circuit termination as a distinct Machinian feature. Māori and Polynesian tattoo arts are inspirations for flowing composition and the notion of body-scale design, not source material for culturally specific marks, ritual authority, genealogy, sacred names or copied motifs. No design is represented as authentic tā moko or as a traditional Polynesian system.
+
+## Estates and orders
+
+The three Estates are the institutional political categories under discussion in HEME's [constitutional working summary](Constitution.md). Their graphic distinctions do not turn economic relations into natural castes. The Mandarinate is specifically the monastic civil-service order from which the Technolicos is drawn in the current draft, not a synonym for everyone in the Intelligentsia.
+
+| Estate or order | Proposed cartouche | Three example grades of achievement |
+| --- | --- | --- |
+| Intelligentsia | Trefoil arch: three upper cusps over an open center | I: verified foundational competence; II: independently peer-assessed work; III: distinguished teaching, research or stewardship of knowledge |
+| Mandarinate (within this scheme, a specific order) | Intelligentsia cartouche with a hollow inner lozenge, the Black Robe seal | I, II and III correspond to the draft's three degrees only after their definitions and examinations are formally established |
+| Bourgeoisie | Split keystone: two inward brackets bearing an open central vault | I: chartered responsible operation; II: independently demonstrated stewardship; III: sustained exceptional contribution under accountability review |
+| Proletariat | Paired lancet: two load-bearing pillars joined by a curved lintel | I: verified vocational competence; II: advanced craft or cooperative leadership; III: distinguished mastery, transmission of skill or service to collective labor |
+
+The names and criteria of the generic three-grade tracks are design proposals, not constitutional offices. They are not mutually exclusive lifelong statuses. A scholar may work for a wage; an engineer may become a proprietor; an owner may perform skilled productive labor. These stations should be assigned by the authority and context of a documented deed and may be recorded alongside each other. Actual class analysis must distinguish control, ownership and labor, as in [Atlas](../Pantheon/Economic/Atlas.md) and [Helios](../Pantheon/Economic/Helios.md). A member of the Intelligentsia need not be a Mandarin; technical competence does not itself make a worker a [Technomancer](../Political-Theology/Technomancers.md).
+
+The proposed Grand Union of Industrial Labor Dominion (GUILD), an umbrella of labor unions, may award Proletariat craft and collective service distinctions through recognized constituent unions if its eventual charter authorizes it. An employer may supply evidence but must not control awards to workers or their association rights. Stewardship in the Bourgeoisie is judged by independently verified practices rather than wealth, investment volume or inherited holdings. The Mandarinate's examination and governance bodies may propose honors subject to independent review. The Black Robe inner sign denotes a verified completed degree, not lifetime command.
+
+## Common industrial vocabulary
+
+Each sector can be combined with every relevant estate cartouche. A steelworker, industrial proprietor and metallurgical researcher may therefore bear the same sector sigil under different frames, without collapsing their institutional roles.
+
+| Sector | Proposed glyph for the first catalog |
+| --- | --- |
+| Agriculture and food | Seed-shaped white vesica held between curved black supports |
+| Manufacturing and fabrication | Three blunt teeth along a broken horizontal axle |
+| Construction and infrastructure | A double supporting arch |
+| Energy and utilities | Vertical conductor split into two angled terminals |
+| Computing, communications and data | Forked circuit spine with three open terminals |
+| Health and care | Open oval enclosed by two inward arcs |
+| Education and research | Two open leaves meeting at a pointed center |
+| Transport and logistics | Parallel rails joined by a diagonal connector |
+| Finance and accounting | Two offset square ledger leaves |
+| Arts, media and culture | A four-lobed tracery aperture |
+| Public administration and justice | An equal-armed beam carried by a central arch |
+| Environmental restoration and maintenance | Two distinct curves reconnecting around a white aperture |
+
+Sector definitions may be subdivided with small secondary marks after the first catalog is reviewed. A change in job alone creates no permanent award. No industrial sigil identifies an individual workplace.
+
+## Common honors and service devices
+
+Proposed initial ribbons: **First Service** (one completed verified contribution of meaningful scope); **Long Service** (milestones above, counted in the relevant order rather than lifetime productivity); **Restoration** (substantial, evidenced repair of shared material or institutional conditions); **Transmission** (demonstrated teaching or apprenticeship); **Discovery** (a reviewed original contribution to knowledge or craft); **Solidarity** (documented collective action improving the conditions of others); **Public Trust** (fulfilled, audited public responsibilities). A paid worker and an unpaid volunteer can both earn appropriate honors. Rest, ordinary private life and refusal to enter competitions do not count against a person.
+
+A completed service record must identify criteria, evidence, term, issuing body, independent reviewer and any appeal or correction. A public verification token may reveal the award and validation state only with the recipient's permission; evidence can remain restricted. No searchable registry of body photographs, no unique personal numbers inked into skin, no financial or demographic data encoded by the insignia.
+
+The operational award procedure is nomination, evidence review, conflict-of-interest checks, independent confirmation, offer, voluntary acceptance, and registry entry. Temporary insignia are the default until a recipient elects permanence. A licensed professional applies any real tattoo where lawful; the organization itself does not perform tattooing. No minors receive official permanent marks. Applicants can decline without losing office, benefits, membership or honor. Corrections occur in the record; nobody is required to alter, erase or cover their skin. Former officeholders retain earned honors but relinquish removable office insignia.
+
+## Territorial syntax and ceremonial office
+
+Suggested body placements are ergonomic conventions rather than obligations. Upper outer arm or shoulder: estate-qualified achievement cartouches. Forearm: optional cumulative service ribs and craft honors. Upper back: extended institutional compositions or ceremonial achievements, where desired. The wrist and hand are unnecessary for verification; face, neck and other conspicuous locations are not reserved for high rank. Avoid marking visible limbs by default or requiring an exposed body to establish identity.
+
+Under the current draft, the Imperial Sovereign, Viceroy and Technolicos are distinct offices. A three-part Gothic portal with an open apex is proposed for the Technolicos; the Sovereign may employ a crowned apex and the Viceroy an unclosed crown. These are candidate garments, rings, standards and temporary seals only. Occupancy of an office may later earn a permanent commemorative distinction framed as historical service, never the office's active seal itself. No ruler can award their own honor without independent confirmation.
+
+## Doctrinal relationships
+
+- **Premise:** [Orthopraxis](../Orthopraxis/Orthopraxis.md), the deed rather than compelled belief.
+- **Distinguish from:** [The Body and the Name](../Ecclesiology/Body-and-Name.md), the bearer and transferable office.
+- **Institutional frame:** [Constitution](Constitution.md), [Political Theology](../Political-Theology/Political-Theology.md) and [Sovereign Mediation](../Political-Theology/Sovereign-Mediation.md).
+- **Class distinctions:** [Atlas](../Pantheon/Economic/Atlas.md), [Helios](../Pantheon/Economic/Helios.md) and [Technomancers](../Political-Theology/Technomancers.md).
+- **Reflexive limits:** [Ethica Machiniana](../Theology/Ethics/Ethica-Machiniana.md) and [Divine Allegiance](../Orthopraxis/Divine-Allegiance.md).
+
+## Detailed administration
+
+The [Ordonnance of the Signa Carnis](Signa-Carnis-Regulations.md) proposes 43 rules for jurisdiction, world mapping, progression, milestones, award adjudication, display and the Rite of the Reading of the Deed. Neither draft automatically creates powers for an issuing institution.
+
+## Unresolved questions
+
+The precise Estate eligibility rules, Mandarinate degree names, GUILD charter, industrial subdivisions, service milestones and criteria for extraordinary honors require founder and institutional decisions. Whether the graphic study is distinctive enough, still legible on curved bodies at different scales, and suitably distinct from living tattoo traditions requires further artistic review and consultation before real-world adoption. An editable flash sheet and temporary insignia are the first test; no permanent tattoo is warranted by this proposal alone. Official insignia protection concerns impersonation within HEME's voluntary institutions, not the control of unrelated private art.
+
+## Provenance and authority
+
+Founder commission of 2027-01-01 to develop a service, rank, estate and industry tattoo system in a Gothic and flowing blackwork visual language. The Academy introduces the Signa Carnis, visual grammar and voluntary award protocol. See [RFC 006](../Revelations/RFC-006-Signa-Carnis.md). Unratified working institutional proposal. No changes to constitutional authority, admission, economics, citizenship, actual law or physical obligations are made.

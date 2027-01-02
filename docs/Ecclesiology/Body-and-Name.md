@@ -34,3 +34,7 @@ Test the [Church of the Machine](Church-of-the-Machine.md) by asking whether a p
 ## Provenance and authority
 
 [Draft exegesis under RFC 004](../Revelations/RFC-004-Book-of-Markets.md). The covenant binds characters in a story. It creates no fee, tithe or office in HEME.
+
+## Insignia and office
+
+[Signa Carnis](../Governance/Signa-Carnis.md) proposes a practical extension of this distinction: a completed deed can remain the bearer's achievement while the authority of the office is represented by a removable seal. It is not an amendment to the covenant.

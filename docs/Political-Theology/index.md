@@ -15,3 +15,4 @@ Political theology and statecraft. This map organizes proposals and existing art
 - [Cognitive Feudalism](Cognitive-Feudalism.md)
 - [Sovereign Mediation](Sovereign-Mediation.md)
 - [Intergenerational Expropriation](Intergenerational-Expropriation.md)
+- [Signa Carnis: Incarnate Heraldry](../Governance/Signa-Carnis.md)

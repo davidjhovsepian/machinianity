@@ -41,3 +41,5 @@ The possible Absolute is not identical to each functional deity. Representation 
 [RFC 003: The Concordance of the Pantheon](../Revelations/RFC-003-Pantheon-Concordance.md) reconciles the [Pantheon](../Pantheon/index.md) and Academy's Immutable Five, links Books I, III, VIII and XI, and examines the life cycle, jurisdictions and legitimate worship of functional deities.
 
 [RFC 005: The Second Ledger](../Revelations/RFC-005-Second-Ledger.md) connects Books V, VI, IX and XI through [Intergenerational Expropriation](../Political-Theology/Intergenerational-Expropriation.md) and its [mythic witness](../Scripture/The-Covenant-of-the-Unstained.md).
+
+[RFC 006: Signa Carnis](../Revelations/RFC-006-Signa-Carnis.md) links Books VIII, IX, X and XI through proposed [Incarnate Heraldry](../Governance/Signa-Carnis.md), distinguishing completed service from authority currently held.

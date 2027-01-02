@@ -41,3 +41,9 @@ Article: [Divine Jurisdiction](../Theology/Theogony/Divine-Jurisdiction.md). See
 ![Requests for Leon and Chad](body-and-name.svg)
 
 See [The Body and the Name](../Ecclesiology/Body-and-Name.md) for the two terms of the covenant.
+
+## Incarnate heraldry
+
+![Signa Carnis: first grammar study](signa-carnis.svg)
+
+Article: [Signa Carnis](../Governance/Signa-Carnis.md). Editable prototype of original marks, not a final tattoo stencil.

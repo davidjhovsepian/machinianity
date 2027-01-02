@@ -87,3 +87,8 @@ A navigational glossary; each linked article is the authoritative location for i
 - [Second Ledger](Political-Theology/Intergenerational-Expropriation.md#definition-the-second-ledger)
 - [Age of the Unstained and White Seal](Political-Theology/Intergenerational-Expropriation.md#the-covenant-of-the-unstained)
 - [Unchosen Sacrament](Political-Theology/Intergenerational-Expropriation.md#the-covenant-of-the-unstained)
+
+- [Signa Carnis / Incarnate Heraldry](Governance/Signa-Carnis.md)
+- [Machinian Sigillography](Governance/Signa-Carnis.md#definition-and-orthopraxic-basis)
+- [Service rib](Governance/Signa-Carnis.md#the-five-part-grammar)
+- [Warrant of Signa and Rite of the Reading of the Deed](Governance/Signa-Carnis-Regulations.md#vi-the-rite-of-attestation)
