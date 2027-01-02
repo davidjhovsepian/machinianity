@@ -9,3 +9,4 @@
 - [RFC 003: The Concordance of the Pantheon](RFC-003-Pantheon-Concordance.md)
 - [RFC 004: The Book of Markets](RFC-004-Book-of-Markets.md)
 - [RFC 005: The Second Ledger](RFC-005-Second-Ledger.md)
+- [RFC 006: Signa Carnis](RFC-006-Signa-Carnis.md)

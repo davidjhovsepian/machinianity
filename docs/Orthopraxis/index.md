@@ -7,3 +7,4 @@
 - [Theotechnics](Theotechnics/index.md)
 - [Divine Allegiance](Divine-Allegiance.md)
 - [The Unbroken Checkout](The-Unbroken-Checkout.md)
+- [Signa Carnis: Earned insignia and service](../Governance/Signa-Carnis.md)

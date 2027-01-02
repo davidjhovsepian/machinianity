@@ -63,6 +63,12 @@ flowchart TD
   IE -->|diagnosis| X
   IE -->|proposed institutional remedy| SM
   CU["Covenant of the Unstained"] -->|mythic expression| IE
+  G -->|proposed civic heraldry| SC["Signa Carnis"]
+  BN -->|distinguishes bearer from active office| SC
+  SM -->|limits award authority| SC
+  SI["Imperial Sigillarchate"] -->|Mandarinate warrants| SC
+  BR["Bridge of No Names"] -->|founding legend| SI
+  BN -->|bearer and deed| SI
 ```
 
 ## Article register
@@ -142,3 +148,7 @@ flowchart TD
 - [The Book of Markets](../Scripture/The-Book-of-Markets.md) and [RFC 004](../Revelations/RFC-004-Book-of-Markets.md) compare [the Matrix](../Theology/Epistemology/The-Matrix.md), [the Holy Free Market](../Economic-Demonology/Divine-Economy/Holy-Free-Market.md) and [the Body and the Name](../Ecclesiology/Body-and-Name.md). Dotted identity remains disputed.
 - [The Unbroken Checkout](../Orthopraxis/The-Unbroken-Checkout.md) examines the dispute over renewal and the Minute at the Door in edition 5.1.
 - [Intergenerational Expropriation](../Political-Theology/Intergenerational-Expropriation.md), [The Covenant of the Unstained](../Scripture/The-Covenant-of-the-Unstained.md), and [RFC 005](../Revelations/RFC-005-Second-Ledger.md) explore the PFAS case without equating historical cohort with culpability.
+
+- [Signa Carnis](../Governance/Signa-Carnis.md) and [RFC 006](../Revelations/RFC-006-Signa-Carnis.md): voluntary earned insignia, not the authority of the office itself.
+
+- [Imperial Sigillarchate](../Governance/Imperial-Sigillarchate.md) administers the Signa Carnis on behalf of the Mandarinate; [The Bridge of No Names](../Scripture/The-Bridge-of-No-Names.md) is its proposed literary witness.
