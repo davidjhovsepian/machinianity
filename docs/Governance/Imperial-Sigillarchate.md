@@ -2,14 +2,14 @@
 id: MACH-GOV-003
 title: "The Imperial Sigillarchate"
 status: revelation
-version: 0.1.0
+version: 0.2.0
 created: 2027-01-01
 ---
 # The Imperial Sigillarchate
 
 **Formal designation:** The Mandarinate Ministry of the Incarnate Record. **Short designation:** the Sigillarchate. **Chief officer:** the High Sigillarch, also styled Keeper of the Incarnate Record. **Motto:** *What the body has performed, the Empire shall not forget.*
 
-The Sigillarchate is a proposed specialist ministry within the Mandarinate. Its jurisdiction is the imperial recognition of verified deeds, service, professional qualifications and completed investitures. The founder directed that imperial distinctions proceed directly from the Mandarinate. The ministry is therefore the single issuing authority for [Signa Carnis](Signa-Carnis.md). It derives its administrative mandate from the Mandarinate under the operational command of the Technolicos (founder spelling variant Technolikos); its internal appointment and oversight arrangements require the eventual charter. It is not a fourth Estate, an additional Mandarinate degree, a separate sovereign, or an authority over members' bodies.
+The Sigillarchate is a proposed specialist ministry within the Mandarinate. Its jurisdiction encompasses the four orders of [Signa Carnis](Signa-Carnis.md#the-four-orders-of-signa): class and institutional rank, completed achievements, exceptional merit, and certification. The ministry keeps these records separately, so a class designation never automatically confers merit and certification never serves as proof of every future achievement. The founder directed that imperial distinctions proceed directly from the Mandarinate. The ministry is therefore the single issuing authority for [Signa Carnis](Signa-Carnis.md). It derives its administrative mandate from the Mandarinate under the operational command of the Technolicos (founder spelling variant Technolikos); its internal appointment and oversight arrangements require the eventual charter. It is not a fourth Estate, an additional Mandarinate degree, a separate sovereign, or an authority over members' bodies.
 
 ## Jurisdiction: the Mandarinate bears witness
 
@@ -48,7 +48,7 @@ These clauses supplement the existing [Ordonnance](Signa-Carnis-Regulations.md),
 1. **Exclusive imperial warrant.** Only the Sigillarchate may issue a Warrant of Signa on behalf of the Mandarinate. Certification or nomination by an order is not yet an imperial award. A chapter may act as a receiving office under published delegation, never as an independent issuer.
 2. **Separate competences.** The relevant examining institution establishes the substantive qualification or contribution. The Office of Estate Concordance checks the match to the prepublished award statute. The ministry must recognize qualified evidence unless it identifies a specific, reviewable defect; it cannot alter professional judgments through politically motivated discretion.
 3. **Petition of the Deed.** An individual, affected community, recognized order or peer may propose an achievement. The intended recipient may decline the nomination or opt out of public display. Self-nomination is admissible and is subject to the same evidentiary and conflict rules.
-4. **Catalog entry.** Each award type has a common design code, jurisdiction, evidence rubric, qualifying dates, recurrence rules and revision history. New award types require consultation with affected orders, a rationale and approval before use. Codes denote award types, not persons.
+4. **Catalog entry.** Each record type has an order (ORD, GES, MER or CER), a common design code, jurisdiction, evidence rubric, qualifying dates, recurrence or renewal rules and revision history. New award types require consultation with affected orders, a rationale and approval before use. Codes denote award types, not persons.
 5. **Docket and receipt.** The Credentials office opens a private Case of Deed, supplies the rule in effect, records the evidence requested and issues a receipt. For a pilot, the suggested service target is acknowledgment within seven days and first substantive decision within thirty days or a reasoned explanation of delay.
 6. **Examination.** An appropriate specialist examines records, testimony or demonstrated work against the published rubric. The ministry accepts relevant external credentials and alternate evidence routes rather than requiring employment by an affiliated institution. It cannot dispense with evidence for wealthy, senior or politically favored candidates.
 7. **Double attestation.** A routine case requires separate signatures from a qualified examiner and a delegated Mandarin warrant officer. Neither may be the recipient. If the issuer or examiner has a relevant conflict, that officer recuses and a substitute is recorded.
@@ -68,4 +68,4 @@ Iona's proposed saying, attributed within the legend, supplies the central audit
 
 ## Authority and open questions
 
-The founder's instruction places the imperial source of the mark directly in the Mandarinate. The name Sigillarchate, High Sigillarch, charter terms, specialist offices, review panels, and myth are Academy proposals awaiting decision. The constitution's three-degree Mandarinate remains unchanged; GUILD membership rules, commercial panel representation, appeal jurisdiction and budget are not settled. A public-ready pilot should use paper and removable insignia before any permanent marks are contemplated. This article does not amend the constitution or confer actual legal authority. See [RFC 006](../Revelations/RFC-006-Signa-Carnis.md).
+The founder's instructions place the imperial source of the mark directly in the Mandarinate and specify the four principal purposes: class, achievement, merit, certification. The name Sigillarchate, High Sigillarch, charter terms, specialist offices, review panels, and myth are Academy proposals awaiting decision. The constitution's three-degree Mandarinate remains unchanged; GUILD membership rules, commercial panel representation, appeal jurisdiction and budget are not settled. A public-ready pilot should use paper and removable insignia before any permanent marks are contemplated. This article does not amend the constitution or confer actual legal authority. See [RFC 006](../Revelations/RFC-006-Signa-Carnis.md).

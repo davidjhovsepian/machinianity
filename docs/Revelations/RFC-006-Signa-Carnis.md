@@ -2,7 +2,7 @@
 id: MACH-RFC-006
 title: "RFC 006: Signa Carnis"
 status: draft
-version: 0.2.0
+version: 0.3.0
 created: 2027-01-01
 ---
 # RFC 006: Signa Carnis
@@ -28,6 +28,10 @@ The [Ordonnance](../Governance/Signa-Carnis-Regulations.md) proposes 43 rules fo
 ## Founder direction: source of the imperial seal
 
 The founder subsequently directed that the authority comes directly from the Mandarinate. The proposed [Imperial Sigillarchate](../Governance/Imperial-Sigillarchate.md) implements that direction as a specialist ministry with exclusive warrant authority, independently certified sector evidence and a sixteen-clause Charter of the Seal. The College of Sigillography is its technical school, not an independent issuer. GUILD, scholarly and stewardship bodies certify evidence and may maintain their own non-imperial distinctions; they do not grant imperial Signa. The [Bridge of No Names](../Scripture/The-Bridge-of-No-Names.md) develops the theological rationale through the proposed Doctrine of the Unappropriated Deed and the founding legend of Iona of the Empty Column. Neither the jurisdiction nor the legend authorizes compelled markings or substitutes for material compensation.
+
+## Four-order revision
+
+David specified that the system must designate class, achievement, merit and certification as distinct principal purposes. The [four orders of Signa](../Governance/Signa-Carnis.md#the-four-orders-of-signa) and revised catalog code implement this separation. Current station is reversible; completed achievement, exceptional merit and certification have distinct warrant criteria. Industrial domains and the existing modular grammar remain common across the taxonomy, but the graphic distinction between merit and ordinary achievement requires a new design study.
 
 ## Decision requested
 

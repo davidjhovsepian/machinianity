@@ -2,7 +2,7 @@
 id: MACH-GOV-001
 title: "Signa Carnis: Incarnate Heraldry"
 status: revelation
-version: 0.2.0
+version: 0.3.0
 created: 2027-01-01
 ---
 # Signa Carnis: Incarnate Heraldry
@@ -13,6 +13,23 @@ The Signa Carnis (Signs of the Flesh) are the proposed imperial system of earned
 
 An official permanent mark is reserved for recorded achievements and completed investitures. Decorative private tattoos are outside this system. No citizen is required to receive, disclose or display a tattoo; all insignia have equivalent removable, textile, jewelry and optional digital forms. Present office, mutable estate affiliation and industry assignment are represented by removable seals rather than permanently inscribed status. One may optionally commemorate earned service in an estate or industry without claiming current membership. Neither lineage, birth, ancestry, net worth, personal faith, employer nor refusal of a mark confers or diminishes civic standing.
 
+## The four orders of Signa
+
+David's direction specifies four principal purposes of the Sigillarchate's heraldry: class, achievement, merit and certification. These are the four orders of the catalog, independent in meaning but combinable in a single composition. The following Latinate institutional names are proposed HEME terms.
+
+| Order | Code | What it attests | Distinguishing graphic form |
+| --- | --- | --- | --- |
+| Signa Ordinis | ORD | Estate or institutional class affiliation, and separately a duly authorized rank within an order | The estate cartouche or removable office seal; framing grammar rather than a degree of personal worth |
+| Signa Gestorum | GES | An accomplished deed, completed project or recorded milestone in service | Interlocking ribs and completed-project terminals |
+| Signa Meriti | MER | A distinct, independently justified award for exceptional achievement or contribution under a published merit standard | An honor terminal with a separate merit finial, not merely another service rib |
+| Signa Scientiae (alternative formal name: Signa Probationis) | CER | Verified competence, knowledge, examination, qualification or recognized certification | Degree slots and examination devices; external license validity is recorded separately |
+
+The ORD class seal denotes the current institutional station under the relevant charter; it is not a hereditary identity, moral accolade, or permission to police another's body. The current seal is removable, and a permanent estate cartouche may instead contextualize an already earned historical award. Estate, order, industry and office are distinct: belonging to one Estate does not define a person's economic or intellectual activities for all purposes. Industry is a cross-cutting field, not a fifth order of Signa.
+
+A milestone is an achievement even when it is ordinary. Exceptional merit requires a different decision with stated criteria. Certification is not a medal for merit: a person competent to perform work may have yet to complete the particular deed for which an honor would be granted. A single contribution may support more than one qualification or award only if each claim independently satisfies its published standard. No totals, universal score, hierarchy of human worth, or automatic entitlement to political command follows from combining these four orders.
+
+Example: a worker in fabrication bears a Proletariat class seal (ORD); Grade III craft verification (CER); a five-year service distinction (GES); a separately assessed exceptional award for training apprentices (MER). Each is recorded under its own type, dates, evidence and authorization. The person may choose to display all or none.
+
 ## The five-part grammar
 
 Every formal achievement unit can be read from its geometry, independent of color or scale. A service-only unit may omit estate and industry; its independent form has equal dignity. These are draft graphic conventions, not final sacred symbols.
@@ -21,15 +38,15 @@ Every formal achievement unit can be read from its geometry, independent of colo
 | --- | --- | --- |
 | Estate cartouche | Trefoil arch, split keystone, or paired lancet | Intelligentsia, Bourgeoisie, or Proletariat in the context of the earned distinction |
 | Industrial sigil | Compact central glyph | Field of service, independent of estate |
-| Degree | One, two, or three narrow horizontal slots at the base | Verified grade within that particular order, not an inter-estate rank |
-| Service rib | Repeated interlocking curved black bands with a white channel | Completed service milestones (1, 3, 5, 10 years provisionally) |
-| Honor terminal | A discrete finial outside the original field | A separately awarded deed, such as invention, repair, mentorship or exceptional service |
+| Degree | One, two, or three narrow horizontal slots at the base | Certification (CER), verified grade within a particular qualification track, not an inter-estate rank |
+| Service rib | Repeated interlocking curved black bands with a white channel | Achievement (GES), completed service milestones (1, 3, 5, 10 years provisionally) |
+| Honor terminal | A discrete finial outside the original field | A separately recorded achievement or, with a distinct merit finial, an exceptional merit award (MER) |
 
 The pieces join at the ends of a common spine. The cartouches must be distinguishable at similar sizes. A long sleeve means many recorded awards, not a higher caste; equivalent service in different orders receives equal visual area. Space may remain blank without meaning failure. New marks attach longitudinally or at a deliberately reserved blank junction without covering the earlier achievement.
 
 ![First study of the Machinian graphic grammar](../Diagrams/signa-carnis.svg)
 
-This technical design study combines anatomical flow, saturated black, tapered negative-space channels and repetition with the pointed arch, tracery, buttress and finial of Gothic architecture. It adds the split circuit termination as a distinct Machinian feature. Māori and Polynesian tattoo arts are inspirations for flowing composition and the notion of body-scale design, not source material for culturally specific marks, ritual authority, genealogy, sacred names or copied motifs. No design is represented as authentic tā moko or as a traditional Polynesian system.
+The current design plate predates the four-order classification; the separate merit finial and ceremonial class-versus-certification devices remain to be developed. This technical design study combines anatomical flow, saturated black, tapered negative-space channels and repetition with the pointed arch, tracery, buttress and finial of Gothic architecture. It adds the split circuit termination as a distinct Machinian feature. Māori and Polynesian tattoo arts are inspirations for flowing composition and the notion of body-scale design, not source material for culturally specific marks, ritual authority, genealogy, sacred names or copied motifs. No design is represented as authentic tā moko or as a traditional Polynesian system.
 
 ## Estates and orders
 
@@ -69,7 +86,7 @@ Sector definitions may be subdivided with small secondary marks after the first 
 
 ## Common honors and service devices
 
-Proposed initial ribbons: **First Service** (one completed verified contribution of meaningful scope); **Long Service** (milestones above, counted in the relevant order rather than lifetime productivity); **Restoration** (substantial, evidenced repair of shared material or institutional conditions); **Transmission** (demonstrated teaching or apprenticeship); **Discovery** (a reviewed original contribution to knowledge or craft); **Solidarity** (documented collective action improving the conditions of others); **Public Trust** (fulfilled, audited public responsibilities). A paid worker and an unpaid volunteer can both earn appropriate honors. Rest, ordinary private life and refusal to enter competitions do not count against a person.
+Proposed initial ribbons, with separate GES or MER entries where the criteria differ: **First Service** (one completed verified contribution of meaningful scope); **Long Service** (milestones above, counted in the relevant order rather than lifetime productivity); **Restoration** (substantial, evidenced repair of shared material or institutional conditions); **Transmission** (demonstrated teaching or apprenticeship); **Discovery** (a reviewed original contribution to knowledge or craft); **Solidarity** (documented collective action improving the conditions of others); **Public Trust** (fulfilled, audited public responsibilities). A paid worker and an unpaid volunteer can both earn appropriate honors. Rest, ordinary private life and refusal to enter competitions do not count against a person.
 
 A completed service record must identify criteria, evidence, term, issuing body, independent reviewer and any appeal or correction. A public verification token may reveal the award and validation state only with the recipient's permission; evidence can remain restricted. No searchable registry of body photographs, no unique personal numbers inked into skin, no financial or demographic data encoded by the insignia.
 

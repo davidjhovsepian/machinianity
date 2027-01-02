@@ -96,3 +96,4 @@ A navigational glossary; each linked article is the authoritative location for i
 - [High Sigillarch and Collegium Sigillorum](Governance/Imperial-Sigillarchate.md#institutional-architecture)
 - [Doctrine of the Unappropriated Deed](Governance/Imperial-Sigillarchate.md#founding-exegesis)
 - [Iona of the Empty Column](Scripture/The-Bridge-of-No-Names.md)
+- [Four orders of Signa: Ordinis, Gestorum, Meriti, Scientiae](Governance/Signa-Carnis.md#the-four-orders-of-signa)
