@@ -2,7 +2,7 @@
 id: MACH-RFC-006
 title: "RFC 006: Signa Carnis"
 status: draft
-version: 0.1.0
+version: 0.2.0
 created: 2027-01-01
 ---
 # RFC 006: Signa Carnis
@@ -25,6 +25,10 @@ The [initial grammar plate](../Diagrams/signa-carnis.svg) illustrates the propos
 
 The [Ordonnance](../Governance/Signa-Carnis-Regulations.md) proposes 43 rules for administering this system across real-world occupations and HEME's fictional institutions through independent attestation, equivalent qualification routes and the Warrant of Signa. The Rite of the Reading of the Deed is voluntary; it does not confer the achievement or require a physical mark.
 
+## Founder direction: source of the imperial seal
+
+The founder subsequently directed that the authority comes directly from the Mandarinate. The proposed [Imperial Sigillarchate](../Governance/Imperial-Sigillarchate.md) implements that direction as a specialist ministry with exclusive warrant authority, independently certified sector evidence and a sixteen-clause Charter of the Seal. The College of Sigillography is its technical school, not an independent issuer. GUILD, scholarly and stewardship bodies certify evidence and may maintain their own non-imperial distinctions; they do not grant imperial Signa. The [Bridge of No Names](../Scripture/The-Bridge-of-No-Names.md) develops the theological rationale through the proposed Doctrine of the Unappropriated Deed and the founding legend of Iona of the Empty Column. Neither the jurisdiction nor the legend authorizes compelled markings or substitutes for material compensation.
+
 ## Decision requested
 
-Review the name and aesthetic, the three Estate cartouches and specific Black Robe variant, the distinction between earned honor and currently held rank, the industry catalog, and the authorization process separately. Decide the titles and criteria for the three Mandarinate degrees before creating final seals. Define the GUILD and other competent awarding institutions under their respective charters. Keep constitution and artistic specification separate until ratification. No merger, constitutional amendment or legal authority is implied; explicit founder approval is required for canonization.
+Review the name and aesthetic, the three Estate cartouches and specific Black Robe variant, the distinction between earned honor and currently held rank, the industry catalog, and the authorization process separately. Decide the titles and criteria for the three Mandarinate degrees before creating final seals. Define the GUILD and other competent certifying institutions under their respective charters, and review the Sigillarchate charter, appointment and appellate procedure. Keep constitution and artistic specification separate until ratification. No merger, constitutional amendment or legal authority is implied; explicit founder approval is required for canonization.

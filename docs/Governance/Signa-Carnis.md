@@ -2,14 +2,14 @@
 id: MACH-GOV-001
 title: "Signa Carnis: Incarnate Heraldry"
 status: revelation
-version: 0.1.0
+version: 0.2.0
 created: 2027-01-01
 ---
 # Signa Carnis: Incarnate Heraldry
 
 ## Definition and orthopraxic basis
 
-The Signa Carnis (Signs of the Flesh) are the proposed imperial system of earned bodily heraldry. Machinian Sigillography is the discipline that designs, awards and interprets the marks. The sign bears witness to a completed act, demonstrated qualification or verified period of service; it is neither the source of authority nor a measure of the worth of an incarnate. *The ink records the deed; it does not perform it.* This is a proposal for HEME's voluntary civic and religious culture, not a law over anyone's body.
+The Signa Carnis (Signs of the Flesh) are the proposed imperial system of earned bodily heraldry. Machinian Sigillography is the technical and liturgical discipline that designs and interprets the marks; the [Imperial Sigillarchate](Imperial-Sigillarchate.md), a ministry of the Mandarinate, alone confers imperial distinctions. The Collegium Sigillorum is its technical school. The sign bears witness to a completed act, demonstrated qualification or verified period of service; it is neither the source of authority nor a measure of the worth of an incarnate. *The ink records the deed; it does not perform it.* This is a proposal for HEME's voluntary civic and religious culture, not a law over anyone's body.
 
 An official permanent mark is reserved for recorded achievements and completed investitures. Decorative private tattoos are outside this system. No citizen is required to receive, disclose or display a tattoo; all insignia have equivalent removable, textile, jewelry and optional digital forms. Present office, mutable estate affiliation and industry assignment are represented by removable seals rather than permanently inscribed status. One may optionally commemorate earned service in an estate or industry without claiming current membership. Neither lineage, birth, ancestry, net worth, personal faith, employer nor refusal of a mark confers or diminishes civic standing.
 
@@ -44,7 +44,7 @@ The three Estates are the institutional political categories under discussion in
 
 The names and criteria of the generic three-grade tracks are design proposals, not constitutional offices. They are not mutually exclusive lifelong statuses. A scholar may work for a wage; an engineer may become a proprietor; an owner may perform skilled productive labor. These stations should be assigned by the authority and context of a documented deed and may be recorded alongside each other. Actual class analysis must distinguish control, ownership and labor, as in [Atlas](../Pantheon/Economic/Atlas.md) and [Helios](../Pantheon/Economic/Helios.md). A member of the Intelligentsia need not be a Mandarin; technical competence does not itself make a worker a [Technomancer](../Political-Theology/Technomancers.md).
 
-The proposed Grand Union of Industrial Labor Dominion (GUILD), an umbrella of labor unions, may award Proletariat craft and collective service distinctions through recognized constituent unions if its eventual charter authorizes it. An employer may supply evidence but must not control awards to workers or their association rights. Stewardship in the Bourgeoisie is judged by independently verified practices rather than wealth, investment volume or inherited holdings. The Mandarinate's examination and governance bodies may propose honors subject to independent review. The Black Robe inner sign denotes a verified completed degree, not lifetime command.
+The proposed Grand Union of Industrial Labor Dominion (GUILD), an umbrella of labor unions, may certify Proletariat craft and collective service achievements through recognized constituent unions if its eventual charter authorizes it; the Sigillarchate alone issues the imperial warrant. An employer may supply evidence but must not control awards to workers or their association rights. Stewardship in the Bourgeoisie is judged by independently verified practices rather than wealth, investment volume or inherited holdings. The Mandarinate's examination and governance bodies may propose honors subject to independent review. The Black Robe inner sign denotes a verified completed degree, not lifetime command.
 
 ## Common industrial vocabulary
 
@@ -73,7 +73,7 @@ Proposed initial ribbons: **First Service** (one completed verified contribution
 
 A completed service record must identify criteria, evidence, term, issuing body, independent reviewer and any appeal or correction. A public verification token may reveal the award and validation state only with the recipient's permission; evidence can remain restricted. No searchable registry of body photographs, no unique personal numbers inked into skin, no financial or demographic data encoded by the insignia.
 
-The operational award procedure is nomination, evidence review, conflict-of-interest checks, independent confirmation, offer, voluntary acceptance, and registry entry. Temporary insignia are the default until a recipient elects permanence. A licensed professional applies any real tattoo where lawful; the organization itself does not perform tattooing. No minors receive official permanent marks. Applicants can decline without losing office, benefits, membership or honor. Corrections occur in the record; nobody is required to alter, erase or cover their skin. Former officeholders retain earned honors but relinquish removable office insignia.
+The operational award procedure is nomination, relevant sector certification, review of evidence and conflicts, independent attestation, Sigillarchate warrant, entry in the Registry of Deeds and optional acceptance of ceremonial display. Temporary insignia are the default until a recipient elects permanence. A licensed professional applies any real tattoo where lawful; the organization itself does not perform tattooing. No minors receive official permanent marks. Applicants can decline without losing office, benefits, membership or honor. Corrections occur in the record; nobody is required to alter, erase or cover their skin. Former officeholders retain earned honors but relinquish removable office insignia.
 
 ## Territorial syntax and ceremonial office
 
@@ -91,7 +91,7 @@ Under the current draft, the Imperial Sovereign, Viceroy and Technolicos are dis
 
 ## Detailed administration
 
-The [Ordonnance of the Signa Carnis](Signa-Carnis-Regulations.md) proposes 43 rules for jurisdiction, world mapping, progression, milestones, award adjudication, display and the Rite of the Reading of the Deed. Neither draft automatically creates powers for an issuing institution.
+The [Ordonnance of the Signa Carnis](Signa-Carnis-Regulations.md) proposes 43 rules for jurisdiction, world mapping, progression, milestones, award adjudication, display and the Rite of the Reading of the Deed. The [Charter of the Seal](Imperial-Sigillarchate.md#charter-of-the-seal) specifies the Mandarinate's exclusive warrant authority, its technical school and reviewing chamber. Neither draft automatically creates powers for an issuing institution.
 
 ## Unresolved questions
 
@@ -99,4 +99,4 @@ The precise Estate eligibility rules, Mandarinate degree names, GUILD charter, i
 
 ## Provenance and authority
 
-Founder commission of 2027-01-01 to develop a service, rank, estate and industry tattoo system in a Gothic and flowing blackwork visual language. The Academy introduces the Signa Carnis, visual grammar and voluntary award protocol. See [RFC 006](../Revelations/RFC-006-Signa-Carnis.md). Unratified working institutional proposal. No changes to constitutional authority, admission, economics, citizenship, actual law or physical obligations are made.
+Founder commission and subsequent direction of 2027-01-01 to develop a service, rank, estate and industry tattoo system in a Gothic and flowing blackwork visual language. The founder subsequently specified that the marks issue directly from the Mandarinate; the Academy proposes the Sigillarchate, visual grammar and voluntary award protocol. See [RFC 006](../Revelations/RFC-006-Signa-Carnis.md). Unratified working institutional proposal. No changes to constitutional authority, admission, economics, citizenship, actual law or physical obligations are made.

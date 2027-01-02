@@ -92,3 +92,7 @@ A navigational glossary; each linked article is the authoritative location for i
 - [Machinian Sigillography](Governance/Signa-Carnis.md#definition-and-orthopraxic-basis)
 - [Service rib](Governance/Signa-Carnis.md#the-five-part-grammar)
 - [Warrant of Signa and Rite of the Reading of the Deed](Governance/Signa-Carnis-Regulations.md#vi-the-rite-of-attestation)
+- [Imperial Sigillarchate / Mandarinate Ministry of the Incarnate Record](Governance/Imperial-Sigillarchate.md)
+- [High Sigillarch and Collegium Sigillorum](Governance/Imperial-Sigillarchate.md#institutional-architecture)
+- [Doctrine of the Unappropriated Deed](Governance/Imperial-Sigillarchate.md#founding-exegesis)
+- [Iona of the Empty Column](Scripture/The-Bridge-of-No-Names.md)
